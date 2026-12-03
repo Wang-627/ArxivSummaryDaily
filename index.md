@@ -3,12 +3,12 @@ layout: default
 title: Arxiv论文总结报告
 ---
 
-[查看所有摘要归档](archive.md) | 更新日期: 2026-12-01
+[查看所有摘要归档](archive.md) | 更新日期: 2026-12-03
 
 # Arxiv论文总结报告
 
 ## 基本信息
-- 生成时间：2026-11-30 23:07:21
+- 生成时间：2026-12-03 11:37:07
 - 使用模型：gemini-2.0-flash
 - 论文数量：200 篇
 
@@ -18,1801 +18,1801 @@ title: Arxiv论文总结报告
 
 
 论文 1：
-标题：Mixed-valence fractional Chern insulators and fractionalized Fermi liquid in a topologically trivial band
-作者：Boran Zhou, Ya-Hui Zhang
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37958v1
+标题：Quantum Boltzmann Equation for Static Correlation in Crystalline Solids
+作者：Romit Chakraborty
+发布日期：2026-12-02
+arXiv链接：https://arxiv.org/pdf/2612.03652v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 2：
-标题：What a chaotic Floquet system remembers: Universal Krylov spread and an endpoint transition
-作者：E. Medina-Guerra, I. V. Gornyi, Yuval Gefen
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37895v1
+标题：Approximate Haag duality is almost exact
+作者：Ruizhi Liu, Lauritz van Luijk, Pieter Naaijkens, Yoshiko Ogata, Alexander Stottmeister, Daniel Wallick, Henrik Wilming
+发布日期：2026-12-02
+arXiv链接：https://arxiv.org/pdf/2612.03617v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 3：
-标题：Modular linear-optics collision model for quantum readout
-作者：Tanay Shardul Gangan, Archak Purkayastha
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37862v1
+标题：Polarization-Driven Crossover of Spin-Transfer Statistics in the Infinite-$U$ Hubbard Chain
+作者：Cătălin Paşcu Moca, Ovidiu I. Pâţu, Balázs Dóra
+发布日期：2026-12-02
+arXiv链接：https://arxiv.org/pdf/2612.03608v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 4：
-标题：Interpreting Latent Electrostatics in Charge-Aware Machine Learning Potentials for Battery Electrolytes
-作者：Abibat Adekoya-Olowofela, Sukriti Manna, Shola Folarin, Mikhail Trought, Benjamin Emley, Ann Straccia, Avinesh Ojha, Subramanian K. R. S. Sankaranarayanan, Xueping Qin
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37847v1
+标题：Crystal-Field-Dependent Magnetocaloric Effects in Triangular-Lattice Rare-Earth Borates: Insights into Sub-Kelvin Adiabatic Demagnetization Refrigeration
+作者：Cheng Su, Xinyang Liu, Tengfei Peng, Zihang Gao, Mingkai Gao, Yonglin Wang, Zhixing Hu, Zhentao Huang, Manh Duc Le, Juping Xu, Wen Yin, Wei Luo, Xin Tong, Wei Li, Gang Su, Junsen Xiang, Peijie Sun, Wentao Jin
+发布日期：2026-12-02
+arXiv链接：https://arxiv.org/pdf/2612.03539v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 5：
-标题：Efficient recursive vertex-contraction algorithm for the evaluation of Matsubara sums in finite-temperature many-body perturbation theory
-作者：Amel Kaibi, Mohamed Amine Tag
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37820v1
+标题：Two-Dimensional Magnetic Order with Vanishing Interlayer Coherence in a Spin-1 Triangular-Lattice Antiferromagnet
+作者：Shanfeng Zhang, Cheng Su, Jianxin Gao, Jianglong Zhang, Tengfei Peng, Eric Ressouche, Karin Schmalzl, Feiran Shen, Lunhua He, Thomas J. Hicken, Hubertus Luetkens, Hao Deng, Wei Li, Wentao Jin
+发布日期：2026-12-02
+arXiv链接：https://arxiv.org/pdf/2612.03536v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 6：
-标题：Gate-tunable weak localization and magnetoconductance in La-doped SrSnO3 thin-film devices
-作者：Long Cheng, Junghyun Koo, Dongho Won, Donghwan Kim, Chengyu Zhu, Bharat Jalan, Kiyoung Lee, Weideng Sun, Gang Qiu
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37817v1
+标题：LiPNOF: A Predicted Mixed-Anion Deep-Ultraviolet Nonlinear Optical Material
+作者：Polina Yu. Cherezova, Dmitry V. Rybkovskiy, Artem R. Oganov
+发布日期：2026-12-02
+arXiv链接：https://arxiv.org/pdf/2612.03485v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 7：
-标题：Chern Insulators as Fixed Points of Entanglement Renormalization
-作者：Hing Nin Chan, Wenqing Xie, Sing Lam Wong, Hoi Chun Po
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37788v1
+标题：A projector method for nonlinear harmonic generation in solids
+作者：YingXing Cheng, Congwei Xie, Zhihua Yang, Shilie Pan
+发布日期：2026-12-02
+arXiv链接：https://arxiv.org/pdf/2612.03470v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 8：
-标题：Fractionalized chiral edge dynamics from initial product states
-作者：Shi Feng, Willian M. H. Natori, Michael Knap, Johannes Knolle
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37785v1
+标题：Multi-domain Local Learning in Physical Networks from Excess Entropy Production
+作者：Sagi Senderovich, Anna Zigelman, Amir Gat
+发布日期：2026-12-02
+arXiv链接：https://arxiv.org/pdf/2612.03459v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 9：
-标题：Na/Vacancy Ordering and Its Interplay with Phase Stability, Redox Chemistry, and Local Structure in Na$\_x$V$\_2$(PO$\_4$)$\_3$
-作者：Stefan Schären, Manuel Dillenz, Valentina Sanella, Iurii Timrov
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37776v1
+标题：Interplay of Oxygen Incorporation and Crystalline Coherence in Governing the Magnetic, Electronic and Thermoelectric Properties of Epitaxial LaCoO3 Thin Films
+作者：Tongwei Zhu, Brajagopal Das, Amit Cohen, Régis Debord, Nadia Baskali Bouregaa, Anne Lamirand, Claude Botella, Clarisse Furgeaud, Guillaume Saint-Girons, Stéphane Pailhès, Lior Kornblum, Romain Bachelet
+发布日期：2026-12-02
+arXiv链接：https://arxiv.org/pdf/2612.03451v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 10：
-标题：Thermodynamic inference from excursions into hidden states: theory and quantum-dot experiment
-作者：Guilherme Fiusa, Jann van der Meer, Tan Van Vu, Vivek Wadhia, Natalia Ares, Gabriel T. Landi, Pedro E. Harunari
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37763v1
+标题：First-Principles Strong-Field Large-Amplitude Real-Time Electron Dynamics
+作者：Shuo-Yi Hu, Bing Gu
+发布日期：2026-12-02
+arXiv链接：https://arxiv.org/pdf/2612.03405v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 11：
-标题：Electrostatics of homogeneous anisotropic dielectrics: Green's function, metric-adapted multipoles, and consequences for buried charges, surface probes and inclusions
-作者：Joao Elias F. S. Rodrigues
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37739v1
+标题：Grain boundaries in parabolic spiral lattices
+作者：Takamichi Sushida, Yoshikazu Yamagishi
+发布日期：2026-12-02
+arXiv链接：https://arxiv.org/pdf/2612.03388v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 12：
-标题：Casimir effect of symmetrically gapped chiral fermions
-作者：C. W. J. Beenakker
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37715v1
+标题：Ferroaxial order: Classification, symmetry, materials, and properties
+作者：Tsuyoshi Kimura
+发布日期：2026-12-02
+arXiv链接：https://arxiv.org/pdf/2612.03384v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 13：
-标题：Uncovering the Electronic and Structural Origins of Oxygen-Vacancy Formation Energies through Data-Driven Learning
-作者：Zhenhao Zhou, Yi Li, Yang Cao, Zhenpeng Yao
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37684v1
+标题：Charge-density-wave-induced Dzyaloshinskii--Moriya exchange in the presence of superconductivity
+作者：Siqi Shao
+发布日期：2026-12-02
+arXiv链接：https://arxiv.org/pdf/2612.03365v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 14：
-标题：Magneto-optical spectroscopy of (In)GaSb/AlGaSb quantum dots
-作者：Giulio Barbieri, José Manuel Llorens, Abhiroop Chellu, Joonas Hilska, Lucie Leguay, Andrei Schliwa, Teemu Hakkarainen, Benito Alén
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37677v1
+标题：SymDCT: Symbolic diffusion-tensor computation from atomic-scale jump kinetics in anisotropic crystals
+作者：Pavel V. Vladimirov
+发布日期：2026-12-02
+arXiv链接：https://arxiv.org/pdf/2612.03347v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 15：
-标题：Tracking exciton diffusion across distance and time in rubrene microcrystals
-作者：Moha Naeimi, Ingo Barke, Stefan Lochbrunner, Sylvia Speller
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37672v1
+标题：Bare Oscillator Cutoffs, Clustering and Thermodynamic Limits in the Holstein Model
+作者：Davis Rens
+发布日期：2026-12-02
+arXiv链接：https://arxiv.org/pdf/2612.03342v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 16：
-标题：Scaling charge-aware machine learning molecular dynamics through memory-bounded GPU streaming
-作者：Xiaoyun Yu, Yicheng Chen, Peichen Zhong
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37665v1
+标题：Chromium reshapes deformation and damage in tungsten carbide-cobalt composites
+作者：Zheng Zhong, Jianfeng Cai, Hongjian Chen, Yifan Zheng, Jiacheng Shen, Kaibo Zou, Bowen Huang, Zhuoming Xie, Chao Yin, Shequan Wang, Hao Zhang, Wangyu Hu, Jie Hou
+发布日期：2026-12-02
+arXiv链接：https://arxiv.org/pdf/2612.03303v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 17：
-标题：GeoSaddle: Geometry-Guided Saddle Networks for Periodic Ion Migration
-作者：Chengrui Xu, Shyue Ping Ong
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37630v1
+标题：Spin Excitons Modulated by Magnetic Orders in a Magnetic Weyl Semimetal NdAlSi
+作者：Bo Zhang, Junbo Liao, Lihao Xia, Zhentao Huang, Yanyan Shangguan, Shufan Cheng, Hao Xu, Zihang Song, Shuai Dong, Maofeng Wu, Wei Wang, Ryoichi Kajimoto, Mitsutaka Nakamura, Song Bao, Zhao-Yang Dong, Shun-Li Yu, Jian-Xin Li, Jinsheng Wen
+发布日期：2026-12-02
+arXiv链接：https://arxiv.org/pdf/2612.03281v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 18：
-标题：Extinction spectroscopy of a single colloidal perovskite quantum dot coupled to a tunable microcavity
-作者：Marina Cagnon-Trouche, Zakaria Said, Jakob Reichel, Christophe Voisin, Yannick Chassagneux, Carole Diederichs
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37628v1
+标题：Octupolar magneto-optics of altermagnets: Spin conservation, spin-orbit coupling, and surfaces
+作者：Shun Zhou, Fangwei Han, Qi Zhang, Shen V. Chong
+发布日期：2026-12-02
+arXiv链接：https://arxiv.org/pdf/2612.03259v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 19：
-标题：Algebraic Framework and Optimal Thresholds for Topological Codes in Spacetime
-作者：Bai-Bo Wang, Ji-Ze Xu, Hai-Jun Liao, Hao Song, Ke Liu
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37575v1
+标题：Negative electric currents in quantum dots driven by short voltage pulses
+作者：Mrinmoyee Saha, Om Gupta, Riya Baruah, Pedro Portugal, Christian Flindt
+发布日期：2026-12-02
+arXiv链接：https://arxiv.org/pdf/2612.03249v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 20：
-标题：Nonlinear translational-gauge dynamics of acoustic Goldstone modes in crystals
-作者：Marco Vallone
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37537v1
+标题：Measuring the spin-splitter conductivity of altermagnets with light
+作者：Shun Zhou, Fangwei Han, Qi Zhang, Shen V. Chong
+发布日期：2026-12-02
+arXiv链接：https://arxiv.org/pdf/2612.03247v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 21：
-标题：Porous Silicon Microcavities Coupling Resonant Raman Enhancement with Light-Driven Biomolecular Redox Control
-作者：Irina S. Kriukova, Almar Al-Assaad, Evelyn Granizo, Aleksandr A. Knysh, Daria Kalenichenko, Abdelilah Beljebbar, Alyona Sukhanova, Igor Nabiev
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37504v1
+标题：Large-scale calculations of non-adiabatic couplings from time-dependent density functional theory and the Bethe-Salpeter equation
+作者：Stefano Paolo Villani, Yu Jin, Victor Wen-zhe Yu, Giulia Galli
+发布日期：2026-12-02
+arXiv链接：https://arxiv.org/pdf/2612.03238v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 22：
-标题：Roton-Based Unified Origin of Low-Temperature Anomalies in SrTiO$\_3$
-作者：Fernando Gómez-Ortiz, Louis Bastogne, Philippe Ghosez
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37494v1
+标题：Interlayer-potential-induced Quasi-Half-Valley Metal state in Antiferromagnetic Cr$\_2$NSCl MXene Bilayer
+作者：Sakshi Goel, Arti Kashyap
+发布日期：2026-12-02
+arXiv链接：https://arxiv.org/pdf/2612.03159v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 23：
-标题：Interplay of Electronic Correlations and Magnetism in Two-Dimensional Lanthanides
-作者：Alireza Shabani, Kristian S. Thygesen, Thomas Olsen
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37449v1
+标题：Bayesian Optimal Experimental Design for Time-zero determination
+作者：Samuel Klein, Zhe Zhang, Dylan Kennedy, Surjendu Bhattacharyya, Xinxin Cheng, Sharon Philip, Auralee Edelen, Robert Joel England, Daniel Ratner, Ryan Roussel, Sean Gasiorowski, Fuhao Ji
+发布日期：2026-12-02
+arXiv链接：https://arxiv.org/pdf/2612.03137v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 24：
-标题：Spectral and directional super-Planckian thermal emission of subwavelength dielectric surface discs
-作者：K Kontou, O Merchiers, P. -O Chapuis
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37417v1
+标题：Crystal Structure and Molecular Charge of Two Crystal Morphologies of $κ$-(ET)$\_4$Hg$\_{3-δ}$X$\_8$ (X = Cl, Br)
+作者：Dita Puspita Sari, Arifa D. Agustin, Aulia A. Firdaus, Tsukasa Takahashi, Ishana Tupe, Fathan M. Santana, Muhammad K. Nuryadin, Yasuyuki Ishii, Isao Watanabe, Izabela I. Rzeznicka, Hiromi Taniguchi
+发布日期：2026-12-02
+arXiv链接：https://arxiv.org/pdf/2612.03063v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 25：
-标题：Boundaryless non-Hermitian skin effect and exceptional points in the Baxter--Fendley $Z\_N$ spin chain
-作者：Xu Feng, Shu Chen
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37401v1
+标题：Morphology-Dependent Inhomogeneous Superconducting Shielding in $κ$-(ET)$\_4$Hg$\_{3-δ}$Br$\_8$ Single Crystals
+作者：Ishana V. Tupe, Aulia A. Firdaus, Arifa D. Agustin, Tsukasa Takahashi, Yasuyuki Ishii, Hiromi Taniguchi, Dita P. Sari
+发布日期：2026-12-02
+arXiv链接：https://arxiv.org/pdf/2612.03057v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 26：
-标题：Optical Hall valve and light-induced Berry curvature dipole in monolayer Ising metals
-作者：Yusuf Wicaksono, Toshikaze Kariyado
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37364v1
+标题：Flat-Band Anderson Metal with Quantum Metric
+作者：Bo Fu, Yulin Qin, Jian Li, Chang-An Li
+发布日期：2026-12-02
+arXiv链接：https://arxiv.org/pdf/2612.03008v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 27：
-标题：Combined two-temperature model molecular dynamics simulations of Al-Cu alloys
-作者：Simon Kümmel, Johannes Roth
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37326v1
+标题：High-Temperature Detection of Environmentally Hazardous Sulfur Dioxide (SO2) Using MgMoO4 and NiWO4 Chemiresistive Microsensors: Surface Chemical States and Microstructural Reconstruction
+作者：Engin Ciftyurek, Edward M. Sabolsky
+发布日期：2026-12-02
+arXiv链接：https://arxiv.org/pdf/2612.02998v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 28：
-标题：Two-Cooper-pair Josephson junction from Cooper-pair splitting
-作者：Pei-Hao Fu, Luca Chirolli
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37325v1
+标题：Universal mechanism for entanglement phase transitions in the no-click limit
+作者：Shan-Zhong Li, Zhi Li
+发布日期：2026-12-02
+arXiv链接：https://arxiv.org/pdf/2612.02993v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 29：
-标题：Longer disordered rings conduct better
-作者：Moumita Patra
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37314v1
+标题：Chiral Interference Controls Spin Transport in Te-Encapsulated Carbon Nanotubes
+作者：Brandon Momanyi, Xiaozheng Fan, Yipeng An, Ruqian Wu
+发布日期：2026-12-02
+arXiv链接：https://arxiv.org/pdf/2612.02947v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 30：
-标题：Non-adiabatic electron-ion dynamics in anharmonic Moire structures
-作者：Shaswati Mandal, Piotr Chudzinski
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37294v1
+标题：Phonon Spectral Functions in Harmonic Mass-disordered Alloys: the Coherent Potential Approximation and Cluster Extensions
+作者：Ruining Zhang, Zhengqian Cheng, Chris A. Marianetti
+发布日期：2026-12-02
+arXiv链接：https://arxiv.org/pdf/2612.02933v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 31：
-标题：Exponentially many protected zero modes and spectral universality in Floquet many-body systems
-作者：Saptadip Roy, Arnab Sen
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37172v1
+标题：Differentiable coercivity for microstructure optimization and the bifurcations of magnetic textures
+作者：Yu Miyazaki
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02899v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 32：
-标题：Lattice softening and bandgap evolution in transition-metal-doped ferroelectric AlN: a systematic DFT study
-作者：Elizaveta Kalika, Ilya Margolin, Anastasia Chouprik
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37086v1
+标题：Microscopic Theory of Ultrafast Charge-Density-Wave Dynamics
+作者：Vishal K. Sharma, Yash Palan, Falko Pientka
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02817v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 33：
-标题：Single-Cone Chiral Ising Universality from Quantum Monte Carlo on the Sphere
-作者：Yuan Da Liao, Zi Yang Meng
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37075v1
+标题：Emergent Nonlocal Dipolar Interactions and the Microscopic Origin of Size Scaling in Dielectric Breakdown
+作者：Pratik Khandagale, Liping Liu, Kaushik Dayal, Pradeep Sharma
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02813v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 34：
-标题：Carrollian Flat Bands: Quantum Geometry and a Hierarchy of Immobility
-作者：Satoshi Iso, Puttarak Jai-akson, Tomoki Ozawa
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37069v1
+标题：Orbital Character Encoded in the Complementary Photoemission Intensities from Silicon Conduction and Valence Bands
+作者：N. R. S. van Venrooij, Procopios Constantinou, Taylor J. Z. Stock, Neil J. Curson, Vladimir N. Strocov, Gabriel Aeppli, Michael E. Flatté, Steven R. Schofield
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02772v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 35：
-标题：Plasmon enhancement and magnetic-field suppression of radio-frequency refectometry signal from electrons on liquid helium
-作者：Mikhail Belianchikov, Sergei Lemzyakov, Denis Konstantinov
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37050v1
+标题：Spatially resolved photoluminescence and binding-configuration heterogeneity of aryl-functionalized (7,5) single-walled carbon nanotubes
+作者：F. Maksimov, T. Yin, Z. Huang, A. Chernov
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02760v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 36：
-标题：Nonlinear Antimagnonics
-作者：A. L. Bassant, R. A. Duine, G. E. W. Bauer, M. Elyasi
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37047v1
+标题：Comparing Bragg coherent diffraction imaging and molecular statics simulations to investigate three-dimensional strain field in metallic nanocrystals
+作者：Maxime Dupraz, Guillaume Beutier, Marc Verdier, Steven J. Leake, Ewen Bellec, Corentin Chatelier, David Simonne, Clément Atlan, Eugen Rabkin, Tobias Schulli, Stéphane Labat, Marie-Ingrid Richard
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02753v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 37：
-标题：Magnetic-Field-Induced Contraction in Sintered CrSb0.5Te0.5
-作者：Yoshihiko Okamoto, Yuki Kubota, Naoyuki Katayama, Kohki Takahashi, Daigorou Hirai, Koshi Takenaka
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.37011v1
+标题：Charge-Tunable Optical and Vibrational Fingerprints of Odd [n]Cumulenes for Organic Electronics
+作者：Marco Agozzino, Chiara Picarelli, Claudio Notarnicola, Vishvam S. Patel, Rik R. Tykwinski, Matteo Tommasini, Carlo S. Casari
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02733v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 38：
-标题：The qRIXS instrument at the Linac Coherent Light Source
-作者：Lingjia Shen, Daniel Jost, Choongwon Seo, Martin Cross, Mina R. Bionta, Alexander N. Petsch, Matthias C. Hoffmann, Siqi Cheng, Matthew Bain, Patrick Oppermann, Christina Pino, Adam Berges, Nicholas Lentz, Margaret Ghaly, Quentin Yougoubare, Frank O'Dowd, Jim Defever, Amy Liang, Eli S. Griff-McMahon, Nishant Pandya, Sam W. Eisenberg, Stephanie Fung, Ryan Lodico, Joseph Dvorak, Daniele Cocco, Joshua J. Turner, Jake D. Koralek, Raybel Almeida, K Ninh, Douglas Garratt, David J. Hoffman, Kristjan Kunnus, Roopali Kukreja, Alessandra Milloch, Christopher T. Parzyck, Wei-Sheng Lee, Antoine Roll, Mark P. M. Dean, Sophia F. R. TenHuisen, Matteo Mitrano, Thorsten Schmitt, Ritika Dagar, Shubhadeep Biswas, Cheng Peng, Joseph Robinson, Matthias F. Kling, Apurva Mehta, Giacomo Coslovich, Georgi L. Dakovski
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.36999v1
+标题：Large-Scale Acceleration of Structure-Aware Coulomb Kernels and Lindhard Screening for Gate-All-Around Transistors
+作者：Krishnendu Ghosh, Borna Obradovic
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02726v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 39：
-标题：Machine-learned electron densities for self-consistent field calculations in plane-wave Kohn-Sham density functional theory
-作者：Zakaria Elabid, Thomas D. Kühne, Attila Cangi
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.36958v1
+标题：Testing ABC Recombination in Semiconductor Materials: A Graphical Approach to Model Assessment and Coefficient Extraction
+作者：Barnaby A. I. Lewis, Mengru Sun, Taeheon Kang, Ulrich T. Schwarz, Samuel D. Stranks, Simon Kahmann
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02705v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 40：
-标题：Enhanced broadband yellow emission from charge-transfer states in a TADF organic ionic pair
-作者：Veerapandian Vallapandian, Rajaboopathi Mani, Sugasri Chinnasamy, Alagiri Mani
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.36938v1
+标题：Predicting Multicomponent Mixture Properties with Hierarchical Representation Learning
+作者：Luca Mondonico, Jacob Florian, Ryan Lam, Yi Cui, Zhenan Bao
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02688v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 41：
-标题：KTaO$\_3$-based Double Quantum Dots in the single-electron limit
-作者：Sayanwita Biswas, Jiangfeng Yang, Prithwijit Mandal, Miles Klingman, Sakshi Takale, Ranjani Ramachandran, Aria Hajikhani, Patrick Irvin, Chang-Beom Eom, Jeremy Levy
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.36901v1
+标题：Strain susceptibility of vanadium in silicon carbide
+作者：Christina Wicker, Nolan Bitner, Benedikt Tissot, Guodong Bian, Jonghoon Ahn, Benjamin Pingault, Adam Gali, Guido Burkard, F. Joseph Heremans, David D. Awschalom
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02669v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 42：
-标题：Decoupling Bias Position and Timing in Metadynamics
-作者：Konstantin Stracke, David M. Huang, Jack D. Evans
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.36887v1
+标题：Patterned edges and the nonlocal viscosity of electron fluids
+作者：Jack H. Farrell
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02626v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 43：
-标题：Boundary-controlled algebraic vorticity order in Shakti artificial spin ice
-作者：Chaeyeon Kim, Suhwan Yoo, Jeehoon Choi, Hee Young Kwon, Changyeon Won
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.36877v1
+标题：Probing the universality class of the three-dimensional Ising-Higgs multicritical point via a cluster kernel sampling algorithm
+作者：Omer Paz, Snir Gazit
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02605v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 44：
-标题：NEP-EM26: A Neuroevolution Potential for Accurate and Efficient Detonation Velocity Prediction in CHNO Energetic Materials
-作者：Zhenkun Qiu, Junwen Duan, Zifeng Liu, Zheyong Fan, Xuecheng Shao, Wenhui Mi
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.36837v1
+标题：Quantum Paraelectricity in SrTiO3 from the Electron-Phonon Functional Renormalization Group
+作者：Lennart Klebl
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02598v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 45：
-标题：Quantum impurity solver for DFT+DMFT: real-frequency spectral function of Fe-heme on a trapped-ion quantum processor
-作者：Juan W. Pedersen, Evgeny Plekhanov, Kazuhiro Seki, Kentaro Yamamoto, David Muñoz Ramo, Seiji Yunoki
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.36816v1
+标题：Quantum geometry pinch points from electronic chirality reconstruction of quadratic band touchings and application to Mn$\_3$Si$\_2$Te$\_6$
+作者：Miao Li, Arnab Seth, Itamar Kimchi
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02589v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 46：
-标题：Size asymmetry and dynamic cluster persistence in quasi-two-dimensional colloids with competitive interactions
-作者：Chieh-Chih George Yeh, Jin Gyun Lee, Paul Bogdan, Bhuvnesh Bharti, Thomas M. Truskett
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.36794v1
+标题：Fractionalized Excitations in Gapless Topological Phases
+作者：Francisco Divi, Dominic V. Else
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02586v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 47：
-标题：Topologically compensated polar skyrmions in twisted oxide membranes
-作者：Young-Hoon Kim, Harrison A. Walker, Haozhi Sha, Reza Ghanbari, Haoyang Ni, Eli Rodrigues, Jianwei Miao, Ramamoorthy Ramesh, Ruijuan Xu, Sokrates T. Pantelides, Miaofang Chi
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.36781v1
+标题：Inhomogeneous Bulk-Boundary Correspondence via the Spectral Localizer
+作者：Yan-Qi Wang, Ruiqi Xu, Arnab Seth, Itamar Kimchi
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02574v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 48：
-标题：Symmetric and Hall-type transverse harmonics in strained honeycomb lattices: adiabatic and nonperturbative corrections to Berry-curvature semiclassics
-作者：G. F. Mkrtchian
-发布日期：2026-11-27
-arXiv链接：https://arxiv.org/pdf/2611.36741v1
+标题：Mixed-State and Gapless Topological Phases: a Unified Framework
+作者：Rui Wen, Alison Warman, Francisco Divi, Dominic V. Else, Sakura Schafer-Nameki
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02573v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 49：
-标题：Structural and electronic transport investigation of in situ grown InAs-ZnTe core-shell nanowires
-作者：Danylo Mosiiets, Chung Wa Shum, Spencer Freeman, Martien Den Hertog, Susheng Tan, Joël Cibert, Edith Bellet-Amalric, Sergey Frolov, Moïra Hocevar
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36679v1
+标题：Infinite-Temperature Spin Transport in a Strongly-Interacting Two-Dimensional Ensemble of Color Centers in Hexagonal Boron Nitride
+作者：Wonjae Lee, Zhelun Zhang, Jonathan N. Hallén, Sangha Kim, Vincent S. Liu, Ruotian Gong, Thomas Poirier, Bingtian Ye, Chong Zu, James H. Edgar, Chris R. Laumann, Norman Y. Yao
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02567v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 50：
-标题：Non-abelian lattice chiral symmetry from continuous anyon chains
-作者：Christian Copetti
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36666v1
+标题：Towards a quantum ruby lattice antiferromagnet
+作者：Pratyay Ghosh, Daniel Guterding, Akira Matsuo, Koichi Kindo, Taketo Nakatani, Chishiro Michioka, Harald O. Jeschke, Hiroaki Ueda
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02449v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 51：
-标题：Accelerating experimental spintronics research through context provisioning for LLM agents
-作者：Aditya Kumar, Kilian Leutner, Mathias Kläui
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36656v1
+标题：Inverse magnetocaloric effect in spin-1 Heisenberg antiferromagnetic chains for high magnetic field and ultra-low temperature refrigeration
+作者：Anguie Gonzalez Duque, Alexander M. Donald, Sangyun Lee, Shuyi Li, Rasul Gazizulin, Chunjing Jia
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02441v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 52：
-标题：Reentrant Superconductivity in Strontium Titanate Micropillars Under Elastic Stress
-作者：Jacob Franklin, Joshua Bedard, Brenna Petrelli, Ilya Sochnikov
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36638v1
+标题：Dynamics of entanglement entropy after a global quantum quench in integrable field theories
+作者：Emanuele Di Salvo, Jacopo De Nardis, Dirk Schuricht
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02423v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 53：
-标题：A GPU-Native Atom-Resolved Framework for Moiré Analysis of Twisted Bilayer Graphene
-作者：Seongin Kim, Yong-Gak Kim, Sungho Choi, Jinyeong Wang, Sangyun Lee
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36624v1
+标题：Optopiezo-anomalous Hall effect: Diagnosing altermagnets
+作者：Mohsen Yarmohammadi, James K. Freericks, Jairo Sinova
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02414v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 54：
-标题：A common control and data layer for automated electron microscopy
-作者：Cedric Lim, Alexander J. Pattison, Peter Ercius, Mary C. Scott, Jörg Tatchen, Kersten Hahn, Peter A. van Aken, Karen Bustillo, Colin Ophus, Tara P. Mishra
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36623v1
+标题：Graphene as a Backbone for Global Phase Coherence in Disordered Superconductors
+作者：Ron Nordman, Irina Volotsenko, Partha Sarathi Banerjee, Boris Minkovich, Ilya Goykhman, Efrat Shimshoni, Aviad Frydman, Amit Keren
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02399v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 55：
-标题：Towards Experimentally Realizable Superconductors with Disorder-Aware Guided Diffusion
-作者：Andrew F. Valentini, Gabriele D. Di Gianluca, Pawan Prakash, James Grossmann, Jung Soo Kim, Melchior Jean, Benjamin Geisler, Gregory R. Stewart, James J. Hamlin, Peter J. Hirschfeld, Richard G. Hennig
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36615v1
+标题：Integrable Halperin fractional quantum Hall edges beyond free theory
+作者：Zihan Zhou, Chen Bai, Yuqi Li, Biao Lian, Xiao Wang
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02398v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 56：
-标题：A Compact Tensor Representation of Electron-Phonon Interactions
-作者：Yao Luo, Shiv S. Seshan, Khoa Le, Marco Bernardi
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36608v1
+标题：Differential Transcendence and Non-Holonomicity of the Three-Dimensional Ising Model
+作者：Jinzheng Li, Yuqi Li, Yidi Qi, Hao-Yu Sun
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02396v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 57：
-标题：Gradient Quantum Matter at Frustrated Interfaces
-作者：Kaize Wang, Sophie Rodehutskors, Philip J. W. Moll, Jörg Schmalian
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36575v1
+标题：Enhanced Performance of Grafted Diamond/GaN p-n Diodes via Bilayer Interfacial Engineering and Thermal Budget Optimization
+作者：Tsung-Han Tsai, Xuanyu Zhou, Qingxiao Wang, Luke Suter, Chenyu Wang, Aaron Hardy, Tien Khee Ng, Yang Liu, Michael Eller, Stephanie Liu, Connor S. Bailey, Chunbo Zhang, Matthias Muehle, Jung-Hun Seo, Boon S. Ooi, Katherine Fountaine, Vincent Gambin, Zhenqiang Ma
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02384v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 58：
-标题：Instability of single-$q$ helimagnets as an indicator of non-Heisenberg interactions
-作者：Alaric L. Sanders, Nikita D. Andriushin, Darren C. Peets, Paul Steffens, Arno Hiess, Lilian Prodan, Vladimir Tsurkan, Viorel Felea, Dmytro S. Inosov, Johannes Reuther
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36566v1
+标题：Fate of the Green's function zeros in Mott antiferromagnets
+作者：Francesco Valerio Servilio, Carl Lehmann, Lorenzo Del Re, Lorenzo Crippa, Alessandro Toschi, Giorgio Sangiovanni
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02362v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 59：
-标题：Quantum theory of electron energy-loss spectroscopy
-作者：Michael J. Landry, Abhijatmedhi Chotrattanapituk, Ashley S. Dale, Zack West, L. Dagny Davis, Lijun Wu, Ray F. Egerton, Yimei Zhu, Mingda Li
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36551v1
+标题：Direct tracking finds no light-induced slowing of carbon nanotube diffusion in water
+作者：Yining Gan, Qi Pan, Steve Granick
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02339v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 60：
-标题：Fractionalized XY$^*$ criticality in bilayers with opposite magnetic flux
-作者：Liangdong Hu, Matthew Yusuf, Jiangyuan Qian, Chao Han, Zlatko Papić, Liujun Zou, W. Zhu
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36504v1
+标题：SO(3)-Covariant Formulation and Identifiability Limits in Powder-Averaged Magnetic Small-Angle Neutron Scattering
+作者：Michael P. Adams
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02265v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 61：
-标题：Bayesian reconstruction of quantum free energies from path-integral molecular dynamics
-作者：Alexander V. Shapeev, Ivan S. Novikov, Ekaterina Spirande, Andrei Kolmakov, Nikita Rybin
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36489v1
+标题：Spectral gap, stability, and $\mathbb{Z}\_2$ topological order for triangular-lattice Rokhsar-Kivelson and Moessner-Sondhi quantum dimer models
+作者：Yuanda Xu
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02204v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 62：
-标题：Accessing the dynamics of a single spin through the phase of a photonic qubit
-作者：Etienne Bargel, Petr Steindl, Adrià Medeiros, Ilse Maillette de Buy Wenniger, Dario A. Fioretto, Stephen C. Wein, Aristide Lemaître, Isabelle Sagnes, Maria Maffei, Alexia Auffèves, Olivier Krebs, Loïc Lanco, Pascale Senellart
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36468v1
+标题：NeXus as a Community Standard for Data Interoperability in Experimental Materials Science
+作者：Markus Kühbach, Lukas Pielsticker, Rubel Mozumder, Florian Dobener, Carola Emminger, Ron Hildebrandt, Sherjeel Shabih, Aaron S. Brewster, Peter C. Y. Chang, Herbert J. Bernstein, Benjamin Watts, Ray Osborn, Pete R. Jemian, Fernan Saiz, Wout de Nolf, Paul A. Millar, Tanmay Kulkarni, Giannis Koumoutsos, Michael Krieger, Berfin Güner, Martin Aeschlimann, Ralph Ernstorfer, Mark Greiner, Marius Grundmann, Tamás Haraszti, Walid Hetaba, Lauri Himanen, Tommaso Pincelli, Laurenz Rettig, Markus Scheidgen, Chris Sturm, José A. Márquez, Sandor Brockhauser, Claudia Draxl, Christoph T. Koch, Heiko B. Weber
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02200v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 63：
-标题：Fermionic Gaussian Uniatry Network
-作者：Wenqing Xie, Seishiro Ono, Hoi Chun Po
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36462v1
+标题：Shape-Engineered Field-Free Voltage-Controlled Magnetic Tunnel Junction Entropy Source
+作者：Jordan Athas, Eleonora Raimondo, Christian Duffee, Noraica Davila Melendez, Jordan A. Katine, Giovanni Finocchio, Pedram Khalili Amiri
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02180v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 64：
-标题：Review on zero-resistance phenomena in mixed phases
-作者：Ji-Hai Yuan, Ya-Dong Gu, Qing-Song Liu, Jun-Kun Yi, Hao-Yu He, Meng Wang, Jia-Sheng Liu, Zheng-Xin Lin, Zhi-An Ren
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36438v1
+标题：Interfacial water solvates electrons in narrow-band 2D materials
+作者：Hao Lu, Jacques Mandriota, Mikołaj J. Gawkowski, Benjamin X. Shi, Venkat Kapil, Erik G. C. P. van Loon, Malte Rösner, Nikita Kavokine
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02177v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 65：
-标题：Unsupervised autoencoder resolves crystal like order and structure dynamics correlations in Kob Andersen mixtures across compositions
-作者：Sanket Kumawat, Dibyendu Maity, Mohit Sharma, Krishna Rijal, Ujjwal Kumar Nandi, Suman Chakrabarty, Sarika Maitra Bhattacharyya
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36416v1
+标题：The Bose Metal - A Quantum Critical Phase
+作者：Alex Levchenko, Haiwen Liu, Chandra Varma
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02163v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 66：
-标题：DAMi: RL Fine-Tuning of the MiAD Crystal Diffusion Model
-作者：Andrei Nazarov, Maksim Nakhodnov, Nikita Morozov, Karina Kuchma, Nikita Kazeev, Andrey Ustyuzhanin, Mikhail Lazarev, Dmitry Vetrov, Andrey Okhotin
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36383v1
+标题：Nernst Collapse and Finite Thermopower in a Phase-fluctuating Bose Metal
+作者：Dong Qiu, Qi Feng, Yudian Yao, Tianjie Zhou, Yehao Guo, Huiqin Ma, Yuqing Liu, Yang Wang, Peng Li, Junxi Duan, Haiwen Liu, Chao Yang, Chandra M. Varma, Yanrong Li
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02162v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 67：
-标题：Agentic Inference of Adsorbate Configurations on Catalyst Surfaces from Vibrational Spectra
-作者：Dong Hyeon Mok, Seungjun Cha, Jaekyum Kim, Seoin Back, Victor Fung, Guoxiang Hu
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36367v1
+标题：Dyson-Schwinger equation studies of neutron star matter: Roles of vertex corrections and momentum dependence of renormalization functions
+作者：Zhao-Kun Yang, Jie Huang, Hao-Fu Zhu, Guo-Zhu Liu
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02134v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 68：
-标题：Parafermionic formulation of a one-dimensional generalized $N$-state clock model
-作者：Gustavo M. Yoshitome
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36358v1
+标题：Exact diagonalization of the 331, 33311, and cyclic Halperin states in quantum wells of finite width
+作者：Sankar Das Sarma
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02093v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 69：
-标题：Scalable Berry-Phase Polarization Calculations with Numeric Atomic Orbitals
-作者：Elia Stocco, James A. Green, Mariana Rossi, Christian Carbogno
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36357v1
+标题：Surface-Bulk Topology of Bloch Points
+作者：Yuri Tikhonov, Anna Razumnaya, Oleg A. Tretiakov, Dmitrii Naidenko, Boris Khesin, Igor Lukyanchuk
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02092v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 70：
-标题：Charge-transfer state formation in Y6 (BTP-4F) dimers from TD-DFTB surface hopping
-作者：Isabel Creed, Gonzalo Díaz Mirón, Emily Wentworth, Wenbo Sun, Carlos R. Lien-Medrano, Jarvist Moore Frost
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36342v1
+标题：Gravitational angular response of a spin and topological matter through quantum optics and the magnetic field
+作者：Han Zhao, Karyn Le Hur
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02086v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 71：
-标题：Rutile GeO2 Thin Films Grown by Pulsed-Laser Deposition on Differently Oriented Sapphire Substrates for Solar-Blind UV-C Photodetection
-作者：Eriks Dipans, Edvards Strods, Sven Oras, Annamarija Trausa, Katrina Laganovska, Edgars Vanags, Jevgenijs Gabrusenoks, Boris Polyakov, Esme Isik, Edgars Butanovs
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36331v1
+标题：Polarization-mediated attraction from quasiperiodic geometry
+作者：Hyeonsoo Song, YouYoung Joung, SungBin Lee
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02026v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 72：
-标题：Finite-Element Analysis of MOF-Coated SAW Devices for Methane and Nitrous Oxide Sensing
-作者：Suman Acharya, Balasubramanian Srinivasan, Alan O'Riordan, Veda Sandeep Nagaraja
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36323v1
+标题：Quantifying Electronic, Thermal, and Photonic Contributions to the Spatiotemporal Dynamics of Amorphous Silicon Thin Films
+作者：Anton Kyrylenko, Matthew Y. Sfeir
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02024v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 73：
-标题：Molecular Discrimination Using Core-Shell MOF-Coated SAW Devices
-作者：Balasubramanian Srinivasan, Aswin Shibu, Veda Sandeep Nagaraja, Alan O'Riordan
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36314v1
+标题：Interplay of buckling and spin-reorientation transitions in two dimensional flexible materials
+作者：K. A. Maslov, V. Yu. Kachorovskii, I. S. Burmistrov
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01960v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 74：
-标题：Plasmon-phonon coupling from frequency-dependent density-functional perturbation theory
-作者：Guglielmo Marchese, Cyrus E. Dreyer, Massimiliano Stengel
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36308v1
+标题：Surface Odd-Wave Magnetism
+作者：Jiangtao Yu, Jin Cao, Shifeng Qian, Zeying Zhang, Zhenxiang Cheng, Xiaotian Wang
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01954v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 75：
-标题：Spatial extent and entanglement of the Kondo cloud around multiorbital impurities
-作者：Adelina A. Orlandini, Germán G. Blesio, Claudio J. Gazza, Luis O. Manuel
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36282v1
+标题：Effect of high strain-rate on the microstructure and microhardness of metastable austenitic steel 321: A case of the Taylor impact test
+作者：N. V. Melekhin, N. N. Berendeev, V. V. Balandin, A. M. Bragov, D. A. Zotov, A. V. Nokhrin, D. D. Kulagin, K. A. Rubtsova
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01947v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 76：
-标题：Wafer-Scale Route to Quantum-Sensitive Graphene: Making Every CVD Graphene Surface an Ultrasensitive Quantum Sensor Without Cleaning or Nanostructuring
-作者：Yaren Sezen, Mehmet Ali Sarsil, Mina Sofuani, Rabia Pala, Onur Ergen
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36273v1
+标题：Potential of Secondary Electron Electron Beam-Induced Current (SEEBIC) for the Nanoscale Characterization of Supported and Porous Catalyst Materials
+作者：Nathalie Claes, Evgenii Vlasov, Robin Girod, Adrien Moncomble, Bas den Hartigh, Jochem van de Minkelis, Hendrik Van Dessel, Dirk E. De Vos, Matteo Monai, Bert M. Weckhuysen, Jo Verbeeck, Sara Bals
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01931v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 77：
-标题：Interfacial dielectric friction in confined liquids
-作者：Albert Dombret, Hélène Berthoumieux, Paul Robin, Lydéric Bocquet
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36257v1
+标题：A protocol for determining SEI growth exponents, and a falsification test for anomalous transport
+作者：Conrard Giresse Tetsassi Feugmo
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01923v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 78：
-标题：Detecting mutations in double-stranded DNA using graphene nanopores
-作者：Sourav Kundu, Siddhartha Lal
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36207v1
+标题：Statistical model distillation for discovery of inelastic constitutive models with quantified uncertainty
+作者：Atharva Potnis, Jorge-Humberto Urrea-Quintero, David Anton, Henning Wessels
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.02550v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 79：
-标题：Enhanced Nonreciprocal Transport through a Coulomb-blockaded Quantum Dot
-作者：L. Sheng, Z. W. Wang, H. Geng, D. Y. Xing
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36192v1
+标题：Influence of Organic-Chain Engineering on Phase Transition Thermodynamics and Phonon Dynamics in Mixed-Ligand 2D Perovskites
+作者：Ariel Nonato, Beatriz Sánchez Batalla, Manuel Molina-Muriel, Breogán Pato-Doldán, Rui Vilarinho, J. Agostinho Moreira, L. Claudia Gómez-Aguirre
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01911v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 80：
-标题：Ionic superlubricity in intercalated bilayers
-作者：Zihao Yang, Menghao Wu
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36148v1
+标题：Half-integer non-Abelian topological insulators
+作者：Hanchao Wu, Huisheng Xu, Luqi Yuan, Liang Jin
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01899v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 81：
-标题：Large area exciton funneling in suspended monolayer WSe2
-作者：Nilanjan Basu, Svyatoslav Kostyukovets, Mousri Paul, Moshe G. Harats
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36114v1
+标题：Dielectric Engineering of Rashba Spin-Orbit Coupling at Oxide Interfaces
+作者：Janine Gückelhorn, Sergi Plana-Ruiz, Gyanendra Singh, Saul Estandia Rodriguez, Roger Guzman, Kapil Gupta, Fernando Gallego, Luis M. Vicente-Arche, Manuel Bibes, Jaume Gázquez, Gervasi Herranz
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01880v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 82：
-标题：Surface-dependent superconductivity and zero-energy end states in UTe$\_2$
-作者：Fanbang Zheng, Wenhui Li, Dingsong Wu, Bin-Bin Zhang, Zhongzheng Yang, Shuai Qu, Ning Li, Chaofan Zhang, Gang Li, Yulin Chen, Shichao Yan
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36078v1
+标题：Classes of metamaterials generated by recursive cell division
+作者：Alexei Vazquez
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01874v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 83：
-标题：Fermionization and Floquet dynamics of a voltage-biased Josephson junction coupled to a high-impedance transmission line
-作者：Jérôme Estève
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36049v1
+标题：Co-Catalyst-Free Photocatalysis of Black High-Entropy Perovskite Rich in Intrinsic Oxygen Vacancies
+作者：Chenbo Gao, Jacqueline Hidalgo-Jiménez, Ho Truong Nam Hai, Chao Gao, Hui Huang, Kaveh Edalati
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01838v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 84：
-标题：Topological metamaterial platform for bosonic qubits
-作者：D. O. Oriekhov, Mykola Luhanko, Genya Crossman, Guliuxin Jin, Radoica Draskic, Eliska Greplova
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36029v1
+标题：Probing Site-Dependent Hybridization in h-BN/Pt(110): Nanoscale Interplay between Corrugation, Electronic States, and Work Function
+作者：Marco Thaler, Florian Mittendorfer, Erminald Bertel, Laerte L. Patera
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01831v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 85：
-标题：Magnetic phase evolution and Hall effect modulation in Cr-doped stoichiometric Mn$\_{3}$Sn
-作者：Padraig Maderson, Zhiyuan Cheng, Iris Serra, Romain Sibille, Jiacheng Zhang, Yangfeng Guo, Navid Qureshi, Semonti Bhattacharyya, Henrik Jacobsen, Machteld E. Kamminga
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.36015v1
+标题：Thickness-dependent remnant polarization $P\_{r}$ ($-P\_{r}$) of LiNbO$\_{3}$ thin films
+作者：Shengbo Song, Yuchen Zhang, Xudong Tong, Rui Yang, Meiyu Liu, Zhiyu Dong, Feng Gao, Fang Bo, Jingjun Xu, Guoquan Zhang
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01805v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 86：
-标题：High-Throughput First-Principles Screening of Unexplored $β$-MPnX Monolayers for Photocatalysis and Carrier Transport
-作者：Md. Tanvir Ahmed, Saleh Hasan Naqib, Md. Shahajan Ali
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35976v1
+标题：Self-consistent calculation of exciton binding energy and radiative decay time in CdSe/ZnTe type-II core/shell quantum dots
+作者：M. Kria, A. Radu, E. Feddi
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01754v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 87：
-标题：Reconstructing Non-Markovian Forces in Atomic Force Microscopy
-作者：Sergio Santos
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35974v1
+标题：From coherent to partially relaxed BaTiO3 on La0.7Sr0.3MnO3 electrodes: a thickness guide to tetragonality
+作者：Edgar Chaslin, Jean-Baptiste Moussy, Anne Forget, Antoine Barbier
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01726v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 88：
-标题：Defect-induced topological interface states in rhombohedral graphite
-作者：Matteo Moioli, Marcin Mucha-Kruczyński, Michele Pizzochero
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35971v1
+标题：Separating Measurement Artifacts from Endurance Degradation in HfOx-Based FeFETs
+作者：Gilad Zilberman, Mor-Mordechai Dahan, Yair Keller, Halid Mulaosmanovic, Stefan Dünkel, Johannes Müller, Sven Beyer, Eilam Yalon
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01721v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 89：
-标题：High-Temperature Interfacial Antiferromagnetism in Graphene-Confined EuO/Co Heterostructures
-作者：Matteo Jugovac, Iulia Cojocariu, Gustav Bihlmayer, Tevfik Onur Menteş, Andrea Locatelli, Paolo Perna
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35967v1
+标题：Non-volatile control of surface acoustic waves
+作者：Joel Billermann, Sebastian Walfort, Matthias Weiß, Niklas Vollmar, Hubert J. Krenner, Martin Salinga
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01668v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 90：
-标题：Band edges and d levels approaching GW accuracy at semilocal cost
-作者：Ryo Nagai, Shigeru Iwase, Chikashi Shinagawa
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35958v1
+标题：Frustration-driven spontaneous Chern insulator on a honeycomb magnet
+作者：Kaushal Kumar Kesharpu, Alvaro Ferraz, Evgenii A. Kochetov
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01581v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 91：
-标题：Beyond the Well-Mixed Smoluchowski Kinetics: Patterns Set Cluster Size in Mixtures of Attracting Particles
-作者：Manuel Dedola, Ludovico Cademartiri, Lara Righi
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35946v1
+标题：Influence of the reduction temperature of TiO2rGO nanotubes on the structural defects studied by Raman spectroscopy
+作者：T. S. Pinheiro, W. Rondan, M. F. Malateaux, M. Lozada, I. Y. Abe, R. M. N. de Assunçao, K. F. Albertin, A. Champi
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01579v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 92：
-标题：Computing free-fermion topology in real space
-作者：Tian Yuan, Yang Qi
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35937v1
+标题：Chiral polar d-wave altermagnets with magnetochiral spin splitting in two-dimensional hybrid metal halides
+作者：Palanichamy Gayathri, Biplab Sanyal, Jonas Fransson
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01564v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 93：
-标题：Discovery of $5d$ transition metal ferromagnet $\mathrm{EuTaO}\_3$ epitaxial films
-作者：Hikaru Okuma, Yusuke Terada, Kazunori Ueno
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35924v1
+标题：Enhancement of Photoluminescence and Low Phytotoxicity of Carbon Dots Synthesized from Industrial Orange By-product and Functionalized with Citric Acid and Ascorbic Acid
+作者：Wilfredo Rondan, Lucas Lemos, M. A. G. Balanta, Pedro Holland, Hernane Barud, Ana Champi
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01549v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 94：
-标题：Fermionic anomalies in 1+1 dimensions from a categorical point of view
-作者：Kotaro Kawasumi, Yuji Tachikawa
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35862v1
+标题：Symmetry-enforced uniqueness of the ideal Chern band in the kagome lattice
+作者：Manato Fujimoto
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01510v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 95：
-标题：Superradiant phase transitions and a singular quantum critical endpoint in a cavity-coupled Heisenberg chain
-作者：Xiaotong Chen, Yiming Wang, Jianda Wu
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35856v1
+标题：Geometric Connection Induced Photonic Transitions
+作者：Divij Ramesh Nalge, Justin C. W. Song, Y. D. Chong
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01509v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 96：
-标题：Lifshitz-type Reconstruction with Screening-sensitive Fermi-pocket geometry in one-dimensional Metals
-作者：Francesca Mazzei, Antonello Sindona
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35849v1
+标题：Kerr-cancelled magnomechanics at the nanoscale
+作者：N. Gajurel, H. Brown, I. Wilson-Rae, S. A. Cavill
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01491v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 97：
-标题：Selective spin-caging in diffusive networks
-作者：A. V. Poshakinskiy
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35842v1
+标题：Origin of magnetoelectricity in a multiferroic oxide with spin liquid-like correlations
+作者：David W. Tam, Ermanno Botti, Flaviano José dos Santos, Christof Niedermayer, David Voneshen, Alexandra A. Turrini, Bertrand Roessli, Ryusuke Misawa, Tsuyoshi Kimura, Iurii Timrov, Michel Kenzelmann
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01477v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 98：
-标题：Quantum Refrigeration via Valley-Selective Bright-Dark Excitonic Dynamics
-作者：Zhichu Chen, Kang Lan, Yingtong Zhu, Zhongxiao Man, Ning Hao, Ping Zhang, Jiyong Fu
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35797v1
+标题：From symmetry-preserving spin fluctuations to altermagnetism-breaking magnetic order
+作者：Evgeny A. Stepanov
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01456v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 99：
-标题：Sliding-Ferroelectric Switching of Valley Polarization and Layer-Locked Anomalous Valley Hall Effect
-作者：Xue-Bing Peng, San-Dong Guo, Chaobiao Zhou, Mingsu Si, Daqiang Gao
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35756v1
+标题：Extreme Longitudinal Thermal Conductivity and Non-Diffusive Heat Transport in Isotopic hBN
+作者：Cleophanie Brochard-Richard, Gaia Di Berardino, Etienne Herth, Chen Wei, Federico Panciera, Thomas Poirier, James H. Edgar, Bernard Gil, Guillaume Cassabois, Maria Luisa Della Rocca, Suman Sarkar, Nedjma Bendiab, Laetitia Marty, Fabrice Oehler, Abdelkarim Ouerghi, Julien Chaste
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01446v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 100：
-标题：Coarse-to-Fine MOF Generation with Periodic U-DiT and Verifier-Guided Linker Editing
-作者：Yuhan Li, Zhaoying Zhang, Xu Wang, Binwu Wang, Yang wang
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35743v1
+标题：Guided wave spectral monitoring for defect detection in moving wires
+作者：Georg Watzl, Wolfgang Haderer, Klarissa Meirer, Edgar Scherleitner, Dominik Katzler, Johannes Kronsteiner, Clemens Grünsteidl
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01441v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 101：
-标题：Chiral Casimir-Polder Force from Chiral Anomaly in Weyl semimetals
-作者：Liang Chen, Xu-Feng Zhao, Xun-Lei Ding, Kai Chang
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35739v1
+标题：Moiré Replica Bands in WSe$\_2$/WS$\_2$ from a Multi-Orbital Tight-Binding Model of WSe$\_2$ and WS$\_2$ Monolayers
+作者：Dario Rossi, Gianmarco Gatti, Felix Baumberger, Louk Rademaker
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01373v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 102：
-标题：Magnetic Control of Stochastic Spin Selection in a Trapped Polariton Condensate
-作者：Meng Niu, Igor Chestnov, Xiaoqing Zhou, Pavlos G. Savvidis
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35705v1
+标题：Analytical diagnosis of $GW$ approximations: the asymmetric Hubbard dimer
+作者：Jean Goossaert, Vitaly Gorelov, George Volonakis, Matteo Gatti
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01325v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 103：
-标题：Electrostatic Boundary Engineering for Room-Temperature Ferroelectric Retention in α-In2Se3/Graphene Neuromorphic Devices
-作者：Prasenjit Ghosh, Sourav Paul, Subhobrata Banerjee, Abhijith M B, Vineet Pandey, Premananda Chatterjee, Kenji Watanabe, Takashi Taniguchi, Ajit Roy, Nicholas R Glavin, Atindra Nath Pal, Krishna Prasad Maity, Vidya Kochat
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35698v1
+标题：Coherent records protect the sign of a topological readout
+作者：Yi Liang
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01317v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 104：
-标题：Nanoscale two-component structural relaxation in the fragile metallic glass Pd$\_{42.5}$Ni$\_{7.5}$Cu$\_{30}$P$\_{20}$ revealed by five-dimensional scanning transmission electron microscopy
-作者：Katsuaki Nakazawa, Hidemi Kato, Tetsu Ichitsubo, Shinji Kohara, Kazutaka Mitsuishi, Koichi Tsuchiya
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35661v1
+标题：pyLSET: an open-source Python package for level set simulations
+作者：Håkan Hallberg
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01262v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 105：
-标题：Identification of Paramagnetic Impurities in Calcium Fluoride Doped with Various Inner Transition Metals
-作者：Steven A. Samuels, Michael Bartokos, Kjeld Beeks, William Campbell, Aleksey Sadekov, Dan Bevan, Michael E. Tobar, Maxim Goryachev
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35626v1
+标题：Gauged optimization of locally purified density operators
+作者：Yilun Yang, Runze Chi, Hao-En Li, Lin Lin
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01220v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 106：
-标题：Ferroelasticity-Controlled Ultrafast Spin Dynamics in 2D Altermagnetic V2STeO
-作者：Tianxia Guo, Yinlu Gao, Ying Zhao, Zhipeng Hou, Jijun Zhao, Xue Jiang
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35611v1
+标题：Symmetry Theory of Floquet Unconventional Magnets
+作者：Jiayu David Cao, Yuntian Liu, Igor Zutic
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01188v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 107：
-标题：Time-dependent resonating Hartree-Fock theory for correlated electron-lattice dynamics: a nonorthogonal multiconfiguration variational approach
-作者：Norikazu Tomita, Akira Takahashi
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35581v1
+标题：Phason Strain and Linear Buckling of Quasicrystalline Frames
+作者：Joohan Nam
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01036v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 108：
-标题：Nuclear magnetic resonance in ultra high magnetic fields: Recent applications to quantum spin systems
-作者：Raivo Stern, Rong Cong, Ivo Heinmaa, Mladen Horvatic, Yoshihiko Ihara, Steffen Kraemer, Hannes Kuehne, Arneil Reyes
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35577v1
+标题：Structural, magnetic, and transport properties of Co/Cr/V co-intercalated single-crystal NbS$\_2$
+作者：Alltrin Dhana Raja Gopal, Mukesh Suthar, Chen-En Yin, Fangjian Zhao, Shouli Zhou, Yalei Huang, Chunqiang Xu, Xiangzhuo Xing, Horng-Tay Jeng, Raman Sankar, Xiaofeng Xu
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.01033v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 109：
-标题：Uncertainty-quantified Hubbard $U$ and energy corrections for r$^2$SCAN+$U$ oxide thermochemistry
-作者：Chikashi Shinagawa, Kohei Shinohara, Jun Oshiki, Tomoya Shiota, So Takamoto, Ju Li
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35542v1
+标题：A Mixed-state Topological Invariant
+作者：Timothy H. Hsieh, Isaac H. Kim, Shengqi Sang, Zijian Song
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.00971v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 110：
-标题：Adiabatic magnetization and the magnetocaloric effect in kagome antiferromagnets
-作者：Katsuhiro Morita
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35526v1
+标题：Nonlinear Quantum Transport in a Ge/SiGe Two-Dimensional Hole Gas
+作者：Yulei Zhang, Zhanning Wang, Jiankun Li, Zhenzhen Kong, Hongzhang Wang, Wendong Bian, Tianming Chang, Zhengshan Guo, Yongfeng Wang, Guilei Wang, Tian Pei
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.00954v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 111：
-标题：Tunneling governs the current jumps of the boundary-driven XXZ chain
-作者：Rohit Narula
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35513v1
+标题：A positive metric for two-dimensional boundaries and defects
+作者：Kristan Jensen
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.00938v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 112：
-标题：Crystal Growth, Defect Structures and Properties of Thorium-Doped BaF$\_2$ Single Crystal for Solid-State Nuclear Optical Clocks
-作者：Lin Li, Yuxiang Li, Qiaorui Gong, Shanming Li, Mingzhu He, Shuang Cai, Peixiong Zhang, Chengchun Zhao, Yin Hang, Longsheng Ma, Shining Zhu
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35482v1
+标题：Exceptional-point criticality beyond the central charge: Logarithmic, Galilean, and Schrödinger field theories
+作者：Ipsita Mandal
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.00922v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 113：
-标题：A Solid-Solid Phase Transition Reverses Carrier Selectivity in the Molecular Crystal Electrolyte (Adpn)$\_2$LiI
-作者：Shujit Chandra Paul, Giselle de Araujo, Phillip Stallworth, Steven Greenbaum, William A. Goddard, Prabhat Prakash, Stephanie L. Wunder, Michael J. Zdilla
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35418v1
+标题：Collective modes of critical Fermi surfaces: transverse gauge fields and the Ising-nematic critical point
+作者：Ipsita Mandal
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.00921v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 114：
-标题：Enhancement and Suppression of Thermal Emission from a Plasmonic Dimer
-作者：Victor Guillemot, Roman Anufriev, Michele Diego, Minggang Luo, Jose Ordonez-Miranda, Georges Hamaoui, Sebastian Volz, Masahiro Nomura
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35405v1
+标题：Kohn-Sham Inversion within the Projector-Augmented-Wave Method
+作者：Pooria Dabbaghi, Yorick Schmerwitz, Ville Korpelin, Hannes Jónsson, Philipp Hansmann, Juan Maria Garcia Lastra, Piotr de Silva, Elvar Örn Jónsson
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.00835v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 115：
-标题：Magnetic-field-induced non-adiabatic spin-relaxation resonances in displaced silicon double quantum dots
-作者：Sanjay Prabhakar, Shambhu Ghimire, Roderick Melnik, Himadri S. Chakraborty
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35403v1
+标题：Raman Spectroscopy of Layered Metal Chalcophosphates: From Structural Signatures to Quantum Phenomena
+作者：Rahul Rao, Ruth Pachter, Thuc T. Mai, Michael A. Susner
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.00812v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 116：
-标题：Interferometric measurement of a quantized rank-2 twist invariant in a frustrated quantum magnet
-作者：Deren Liu, Pinaki Sengupta
-发布日期：2026-11-26
-arXiv链接：https://arxiv.org/pdf/2611.35342v1
+标题：Direct interferometric measurement of a quantized rank-3 many-body twist invariant across a magnetization-plateau transition
+作者：Deren Liu
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.00718v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 117：
-标题：Altermagnetic spin splitting across the Slater-Mott crossover
-作者：Philipp Werner, Francesco Petocchi, Sayed Ali Akbar Ghorashi
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.35336v1
+标题：Interatomic Spin-Orbit Coupling Controls Floquet Spin Splitting and Multiple Topological Transitions
+作者：Runhan Li, Ying Dai, Chengwang Niu, Maia G. Vergniory
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.00705v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 118：
-标题：Efficient First-Principles Thermodynamic Modeling of Pressure-Composition-Temperature Diagrams in Multicomponent Alloys for Hydrogen Storage
-作者：Anderson Silva Chaves, Walter José Botta, Guilherme Zepon
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.35318v1
+标题：Orbital contribution to the inverse Faraday effect of metals from the modern theory of orbital magnetization
+作者：Shashi B. Mishra
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.00635v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 119：
-标题：Agentic Deep Elastic Strain Engineering of Semiconductor Electronic Properties
-作者：Zhe Shi
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.35316v1
+标题：Thermomechanical Analysis of Phase Change Material Based Photonic Structures
+作者：Tinsae Geremew Behaga, Muzhang Huang, Juejun Hu, Hyun Jung Kim
+发布日期：2026-12-01
+arXiv链接：https://arxiv.org/pdf/2612.00602v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 120：
-标题：Stealthy Hyperuniform Collagen Arrays Impart Structural Color to Bird Skin
-作者：Allison Culbert, Halona Dantes, Mahathi Narayanaswamy, Amanda L. Holt, Haina Wang, Alison M. Sweeney
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.35255v1
+标题：Exponential Thickness Scaling of Electrical Transport Under Extreme Confinement: Implications for Ultrathin MoSi Devices
+作者：Alessio Zaccone
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2612.00569v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 121：
-标题：Direct interaction corrections to the density of states in anisotropic conductors with spin-orbit coupling
-作者：Bahruz Suleymanli, B. Tanatar
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.35244v1
+标题：First-principles theory of hydrodynamic and tomographic electron transport
+作者：Changpeng Lin, Nicola Marzari, Andrea Cepellotti, Boris Kozinsky, Jennifer Coulter
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2612.00466v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 122：
-标题：Learning compact and transferable representations of electron-hole interactions for large-scale excited-state simulations
-作者：Christian Venturella, Daniel S. King, Ke Liao, Jiachen Li, Tianyu Zhu
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.35224v1
+标题：Benchmarking sample-based Krylov quantum diagonalization for Hubbard models on near-term superconducting quantum computers
+作者：Matthew Bruenning, Amarnath Chakraborty, Pontus Laurell
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2612.00460v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 123：
-标题：Magnetoelastic coupling in Triple-layer Ferromagnetic Sr$\_4$Ru$\_3$O$\_{10}$
-作者：Lara Kiefer, Zahrasadat Ghazinezhad, Felix Wirth, Jens Mettler, Oksana Zaharko, Vladimir Pomjakushin, Paul Steffens, Karin Schmalzl, Agung Nugroho, Markus Braden
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.35219v1
+标题：Explicitly correlated Gaussian approach to the one-dimensional hydrogen chain: pairing, correlation, and the crossover from free-electron-like to Mott-like behavior
+作者：Paul Spang, Kalman Varga
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2612.00444v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 124：
-标题：Coherent control of optically addressable gallium-vacancy centers in diamond
-作者：Anran Li, Sounak Mukherjee, Rajesh L. Patel, Matthew L. Markham, Nathalie P. de Leon
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.35209v1
+标题：Charged Colloidal Crystals as a Third Soft-Matter Brazovskii Platform
+作者：Hao Wu
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2612.00441v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 125：
-标题：Two types of acoustic plasmons in Sr$\_2$RuO$\_4$ driven by short-range Coulomb interactions
-作者：Pierluigi Cudazzo, Matteo Gatti
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.35196v1
+标题：From Disorder to Crystal: Goal-Conditioned Reinforcement Learning for Inverse Design of Binary Colloidal Structures
+作者：Harry Papargyriou, Ryan Soucek, Beth Hsiao-Yen Wei, Jeetain Mittal, Ali Mesbah
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2612.00425v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 126：
-标题：Nonlinear phononics through molecular dynamics simulations
-作者：Mike Pols, Nicola A. Spaldin
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.35171v1
+标题：Wigner crystallization in the plane
+作者：C. B. Muratov, T. M. Simon
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2612.00414v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 127：
-标题：Quadrupole-induced alignment and sensing with Meissner-levitated micromagnets
-作者：Zhiyuan Wei, Vanessa Wachter, Yiqi Wang, Trisha Madhavan, Mikhail D. Lukin, Benjamin A. Stickler
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.35125v1
+标题：On the Structure of Translation-Invariant, Linear Constraint Models in Two Dimensions
+作者：Domagoj Perković, Benedikt Placke
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2612.00406v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 128：
-标题：Spin-resolved Andreev spectra in spin-orbit-coupled Josephson junctions with mixed-parity pairing
-作者：Markus Plautz, Florinda Viñas Boström, Antonio L. R. Manesco, Karsten Flensberg, Jeroen Danon
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.35089v1
+标题：Photoluminescence from quaternary layered metal chalcophosphates under deep UV excitation
+作者：Rahul Rao, Ryan P. Siebenaller, Michael A. Susner
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2612.00303v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 129：
-标题：Flower Orbitals in Graphene: A Heavy-Fermion Lattice from a Gate-Defined Potential
-作者：Gerrit Niederhoff, Benjamin Kilchmann, Titus Neupert
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.35083v1
+标题：Probing phase robustness and size effect in 2D nanosized copper chalcogenides via in situ tracking
+作者：Urvi Parekh, Liubomyr Matviishyn, Henrik Lund, Kevin Oldenburg, Tobias Korn, Christian Klinke, Rostyslav Lesyuk
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2612.00273v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 130：
-标题：A microscopic continuum model for moiré transition metal dichalcogenides
-作者：Julian Ingham, Harshitra Mahalingam, Raquel Queiroz
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34937v1
+标题：Giant Cavity-Enhanced Second Harmonic Generation in the Chiral van der Waals Semiconductor AgCrP$\_2$Se$\_6$ at Room Temperature
+作者：Simon G. Mitchell, Bumseop Kim, Ann M. Stettler, Victor Vazquez, Bonnie Chen, Bongjun Choi, Zixun Wang, Hanyeop Kim, Jae Hoon Kim, Michael A. Susner, Deep Jariwala, Andrew M. Rappe, Liang Wu
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2612.00244v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 131：
-标题：Brightening spin- and parity-forbidden interlayer excitons through rhombohedral stacking
-作者：Haodong Hu, Chih-En Hsu, Kenji Watanabe, Takashi Taniguchi, Hung-Chung Hsueh, Zhenglu Li, Ziliang Ye
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34900v1
+标题：Monopole cores single out the Standard Model hypercharge
+作者：Triparno Bandyopadhyay
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2612.00218v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 132：
-标题：Spin Loop Currents and Bulk-Edge Structure in Correlated Topological States of WSe$\_2$/MoTe$\_2$ Bilayers
-作者：Po-Jui Chen, Kevin P. Lucht, Andreas Gleis, Andrew J. Millis, J. H. Pixley, Daniele Guerci
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34880v1
+标题：Experimental validation of 4H-SiC as a high-power field emission material
+作者：Salvador Barranco Cárceles, Anthony Ayari, Pascal Vincent, Elias Aguili, Peter Lomax, Aquila Mavalankar, Ian Underwood
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2612.00216v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 133：
-标题：Measuring a buried Bi$\_2$Te$\_3$ epitaxial film through a protective Te cap: an exact three-layer terahertz analysis
-作者：Guilherme R. Russo, Laura O. Dias, Eduardo D. Stefanato, Nicolas M. Kawahala, Sukarno O. Ferreira, Leonarde N. Rodrigues, Felix G. G. Hernandez
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34847v1
+标题：Graphene Flexure Drives Rotational Self-Alignment of Pb Nanoislands
+作者：Roberto Carrasco, Oscar Gutiérrez-Varela, Beatriz Viña-Bausá, Pierre Mallet, Jean-Yves Veuillen, Juan J. Mazo, Iván Brihuega, J. G. Vilhena
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2612.00163v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 134：
-标题：Localization of an Individual Charge Fluctuator in a Si/SiGe Spin Qubit Device
-作者：Leah Tom, John Nichol, Chris Anderson, Mark F. Gyure
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34812v1
+标题：Irreversibility of Learning: Monotonicity Theorems for Universal Quantities under Measurement-Induced RG flow
+作者：Rushikesh A. Patil, Andreas W. W. Ludwig
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2612.00162v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 135：
-标题：Emergent Chern metal in strongly correlated moiré bilayers
-作者：Kaushal Kumar Kesharpu, Evgenii A. Kochetov
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34780v1
+标题：Determining the Pauli limit in UTe$\_2$ from momentum-dependent $g$-factor
+作者：Haoting Xu, Étienne B. -Blanchet, Hae-Young Kee
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2612.00153v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 136：
-标题：A Four-State Potts Model in $\text{Nb}\_4\text{Se}\_4\text{I}\_4$
-作者：Luke J. Meiler, Veronica J. Stewart, Wyatt L. Bunstine, Yuanyuan Xu, Benjamin W. Y. Redemann, Natalia Drichko, Tyrel M. McQueen
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.35075v1
+标题：Thermal quantum criticality of the Ising model in two spatial dimensions
+作者：Julia Wei, Anders W. Sandvik, Norman Y. Yao, Subir Sachdev
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2612.00151v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 137：
-标题：Contrasting anisotropic lattice responses of the $5d^1$ wolframites MgReO$\_4$ and ZnReO$\_4$
-作者：Ugne Miniotaite, Hiroya Sakurai, Jun Sugiyama, Toru Ishigaki, Martin Månsson, Yasmine Sassa
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.35074v1
+标题：Ferrimagnetism from Kondo hybridization waves in the absence of geometric frustration
+作者：Daniel Lozano-Gómez, Matthias Vojta
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2612.00143v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 138：
-标题：Slow mixing of Gibbs sampling for the quantum Curie-Weiss model
-作者：Xiaoyang Huang
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34682v1
+标题：Luttinger relation in charge-$4e$ superconductors at weak and strong coupling
+作者：Yuxuan Wang, Nikolay V. Gnezdilov
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2612.00133v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 139：
-标题：Transverse Shifts Driven by Geometric Orbital Torque in Altermagnets
-作者：Runze Li, Yugui Yao, Zhi-Ming Yu
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34665v1
+标题：exa-dmrg: Toward exascale quantum chemistry with open-source DMRG, from a single CPU core to hundreds of GPUs
+作者：Fabian Langkabel, Fabio Tarocco, Pi A. B. Haase, Fabijan Pavošević, Stefan Knecht, Roberto Di Remigio Eikås
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41837v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 140：
-标题：Frozen Phonons on Dense $\mathbf{q}$-Grids Using Minimal Sets of Non-Diagonal Supercells
-作者：Sebastian Riis Thomsen
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34638v2
+标题：Spin-selective tunneling in altermagnetic quantum dots
+作者：Andrea Maiani, Simon Wozny, José Carlos Abadillo-Uriel, Alberto Cortijo, Ramón Aguado, Rubén Seoane Souto
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41821v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 141：
-标题：Origin of the anomalous shape of the $γ$-loop in paramagnetic Fe1-xCrx alloys from coupled Atomistic Spin Dynamics and ab initio Molecular Dynamics
-作者：Joakim Stenborg, Davide Gambino, Björn Alling
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34565v1
+标题：FormalGen: Agentic formalization and verification of physical mechanisms for compositional design
+作者：Lee Marom, Markus J. Buehler
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41809v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 142：
-标题：Measuring the Roughness of Quasi-Circular Interfaces at Finite Resolution
-作者：Ralph Bulanadi, Asraful Haque, Sumner B. Harris, Rama Vasudevan, Yongtao Liu
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34556v1
+标题：From molecular to atomic superionic water under extreme confinement and pressure
+作者：Ioachim G. Dusa, Chris J. Pickard, Angelos Michaelides, Christoph Schran
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41780v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 143：
-标题：Arbitrarily Weak Losses Destroy Fractal Bandstructure in Temporal Fibonacci Quasicrystals
-作者：Calvin M. Hooper
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34552v1
+标题：Optimizing the performances of quantum sensing foils based on boron vacancy centers in hexagonal boron nitride
+作者：J. Lacaze, T. Clua-Provost, T. Poirier, L. Houzelle, C. Crunteanu-Stanescu, C. Robert, T. Michel, B. Gil, G. Cassabois, J. H. Edgar, V. Jacques
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41751v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 144：
-标题：EGQCA Code: automated high-throughput thermodynamic modeling of solid solutions
-作者：Dominik Spath, Luka Wibmer, Kieran Bozier, Ralf Meyer, Eva Kogler, Efisio Madeddu, Chris Pickard, Markus Aichhorn, Simone Di Cataldo, Luiz T. F. Eleno, Christoph Heil, Pedro N. Ferreira
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34551v1
+标题：The Magnon Hall Effect as Amplifier and Switch in Current Conversion Processes in a Magnetic Insulator/Metal Heterostructure
+作者：I. I. Lyapilin
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41750v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 145：
-标题：High-Throughput Orientation Extraction via Symmetry-Adapted Filters
-作者：Caden Myers, Yucong Chen, Nathan Chalus, Morten R. Eskildsen, Tess Smidt, Simon J. L. Billinge
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34541v1
+标题：Nonequilibrium susceptibilities near ordering instabilities: transient short-range order, thermalization, and finite-size effects in correlated lattice systems
+作者：Nathan Perruchoud, Maksymilian Środa, Philipp Werner
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41648v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 146：
-标题：Magnetic Reconfiguration Controls Spin Splitting and Spin-Orbit-Coupled Responses in Compensated Magnets
-作者：Yongqian Zhu, Lu Liu, Xiaobing Chen, Tong Zou, Yuntian Liu, Zehao Ji, Qihang Liu
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34513v1
+标题：Continuous family of time-optimal control protocols for various constraints
+作者：Maxim S. Shamsutdinov, Ekaterina S. Lebedeva, Andrei A. Stepanenko, Maxim A. Gorlach
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41638v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 147：
-标题：AFM metrology for 3D high aspect ratio semiconductor structures
-作者：Hokyun Chin, Shihwei Yu, Lucas Rencker, Omid Tajalizadehkhoob, Khalid El Maghawry Elsayed, Po-Cheng Wu, Duygu Akbulut, Niranjan Saikumar, Hamed Sadeghian
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34507v1
+标题：Toward Foundation Models for Quantum Dynamics with Provable Generalization
+作者：Guijing Duan, Chen Mo, Di Luo
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41625v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 148：
-标题：LetzElPhC: an electron-phonon code for efficient exciton-phonon workflows
-作者：Muralidhar Nalabothula, Ludger Wirtz
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34500v1
+标题：CrysViz: A Portable, Browser-Based Tool for Crystal Structure Visualisation and Analysis
+作者：Abhijith S. Parackal, Oscar Bulancea-Lindvall, Henricus R. A. ten Eikelder, Rickard Armiento, Florian Trybel
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41613v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 149：
-标题：Comment on "In search of the electron-phonon contribution to total energy"
-作者：Shilpa Paul, Amrita Bhattacharya, T. R. S. Prasanna
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.35050v1
+标题：Deep Learning Quantification of Bainite Fractions from Optical Micrographs of Bearing Steel
+作者：Sebastián Echeverri Restrepo, Stephan Baggeröhr, Hanzheng Huang, Diana Airas Prol, Sandra Bonjer, Stefan Geerts, Boris Minov, Cees Taal, Pei Yan
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41545v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 150：
-标题：Mode-resolved spin-wave spectroscopy by a single paramagnetic center
-作者：Clément Fourniols, Maki Umeda, Eric Clot, Eyub Yildiz, Isabelle Joumard, Benjamin Pigeau, Olivier Klein
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34484v1
+标题：jVMC 2.0: A modular and scalable library for neural quantum states
+作者：Massimo Solinas, Sven Benjamin Kožić, Wladislaw Krinitsin, Jonas B. Rigo, Noe Salmeron, Markus Schmitt
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41541v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 151：
-标题：Seebeck and Hall effects in charge-neutral ballistic graphene as probes of electron-electron interactions
-作者：Z. Z. Alisultanov, A. V. Kavokin
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34482v1
+标题：Path-Resolved Molecular Dynamics Framework for Dumbbell-Interstitial Transport in Fe-Cr Alloys
+作者：Yasir Mahmood, Mathew M. Swisher, Sourabh Bhagwan Kadambi, Mukesh Bachhav, Jia-Hong Ke
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41532v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 152：
-标题：Signatures of multiorbital density waves in the electronic Raman response of bilayer nickelates
-作者：Lauro B. Braz, Ge He, Luis G. G. V. Dias da Silva, Ilya M. Eremin
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34471v1
+标题：Optimal Scaling of Thermodynamic Uncertainty in Fermion Chains
+作者：Zhiyuan Yao
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41531v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 153：
-标题：Quantum dynamics of a charged particle on rotating curved surfaces and space curves in electromagnetic fields
-作者：Long Du, Yong-Long Wang
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34448v1
+标题：Isotropic Failure Without Symmetry: Stochastic Fracture Topology Optimization Converges on and Rivals Bioinspired Architected Materials
+作者：Jaime A. Berkovich, Markus J. Buehler
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41498v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 154：
-标题：Inverted Pendulum in the Sky: Floquet Stabilization of Cosmological Axions
-作者：Tokiro Numasawa, Masahito Yamazaki
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34439v1
+标题：Universal Magnetic Scaling of the Quantum Metric: Implications for the Magneto-Optical Voigt Effect
+作者：Yongpan Li, Cheng-Cheng Liu
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41494v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 155：
-标题：Planckian bounds on thermalization times of strongly coupled open quantum systems
-作者：Jesús Jiménez-Rodríguez, John Calsamiglia, Martí Perarnau-Llobet
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34401v1
+标题：Magnetic feedback cooling of a Meissner-levitated micromagnet
+作者：Andrea Marchese, Pietro Oreglia, Gianluca Rastelli, Andrea Vinante
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41477v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 156：
-标题：Spin-Orbit Coupling in Symmetry-Forbidden Reactions: A Selection Rule Tested on the Chalcogen Trimers
-作者：Shadan Ghassemi Tabrizi
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34375v1
+标题：Determining electron transfer flows between ligands and substrates with density functional theory in real time
+作者：Emmi P. Gareis, Stephan Kümmel
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41473v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 157：
-标题：Electronic topological modes in hexagonal NbSi$\_{2}$ with a double helix
-作者：Issam Mahraj, Andrzej Ptok
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34356v1
+标题：Nature of exciton-lattice-spin coupling in the van der Waals antiferromagnet CrSBr
+作者：Luca Nessi, Francesco Gucci, Serena Bragadini, Khoa B. Le, Connor A. Occhialini, Andrea Iudica, Armando Genco, Ettore Carpene, Rupert Huber, Riccardo Comin, Marco Bernardi, Stefano Dal Conte, Giulio Cerullo
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41422v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 158：
-标题：Intrinsically nonlinear nanomechanical resonator toward the single-phonon Kerr regime
-作者：S. Klingel, T. Althuon, C. Wassmer, C. Sürgers, T. Cubaynes, W. Wernsdorfer
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34345v1
+标题：Highly accurate first-principles models of molecular interactions
+作者：Alexander G. Donchev, Elizabeth Decolvenaere, Michael Bergdorf, Xinyi Guo, Rian C. Kormos, Ka-Hei Law, Amrut Nadgir, Andrei Osipov, Andrew G. Taube, John L. Klepeis, Michael P. Eastwood, David E. Shaw
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41399v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 159：
-标题：Interpretable identification of constitutive parameter field for three-dimensional heterogeneous and graded hyperelastic materials from full-field displacements
-作者：Kanhaiya Lal Chaurasiya, Vaskar Halder, Prajyot Patil, Gaurav Navnath Shinde, Debashish Das, Akshay Joshi
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34310v1
+标题：Flow localization and rarefied gas flow in hierarchical porous aerogels
+作者：Prakul Pandit, Rucha Kunte, Marina Schwan, Cedric J. Gommes, Julia Kowalski, Ameya Rege
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41385v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 160：
-标题：The transverse spin-gradient approximation in noncollinear spin density functional theory
-作者：Mihály A. Csirik
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34301v1
+标题：Partition-Resolved Self-Diagnosing Quantum Hall Arrays using Star-Mesh Topologies
+作者：DaVonne Henry, Dominick S. Scaletta, Tamar M. Padwa, Gretchen B. Ferguson, Evelyn E. Hopkins, Heather M. Hill, Dean G. Jarrett, David B. Newell, Albert F. Rigosi
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41352v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 161：
-标题：Magnetization, susceptibility, and entanglement entropy in antiferromagnetic star-shaped homometallic tetranuclear and pentanuclear Cu(II) complexes
-作者：Gor Mirzoyan, Vladimir V. Papoyan, Andrea Trombettoni, Nikita Titov, Lev Ananikyan, Nerses Ananikian
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34281v1
+标题：Knowledge Transfer from a Universal Interatomic Potential to a Universal Electron Density Model
+作者：Xin Chen, Xinyan Zhang, Duo Wang
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41300v2
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 162：
-标题：Anisotropic magnetic-field modulation of hysteretic sheet resistance in few-layer ferroelectric WTe2
-作者：Arpan Manna, Soumik Mukhopadhyay
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34259v1
+标题：Janus Orientation-Controlled Charge Transfer and Absorptance-Weighted Solar-to-Hydrogen Efficiency in BX/WSTe Heterostructures
+作者：Khawla Chaoui, Warda Elaggoune, Mohamed Achehboune, Luc Henrard
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41262v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 163：
-标题：Fractional Chern Insulator in a Finite-Range One-Band Model
-作者：Tong Liu, Hoi Chun Po
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34255v1
+标题：Bootstrapping mixed correlators in the 3d $\mathrm{O}(N)$ normal boundary universality class
+作者：Wenliang Li, Yuheng Yao
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41217v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 164：
-标题：Hidden f-wave TIVC and Quantum Phase Transitions in Metallic States of Twisted Bilayer Graphene
-作者：Arindam Pramanik, Unmesh Ghorai, Rajdeep Sensarma
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34225v1
+标题：The Fe-S-O ternary phase diagram and inner-core formation in Mars
+作者：Xiaowei Wang, Zepeng Wu, Chen Gao, Liangrui Wei, Tianqi Wan, Zhen Zhang, Renata M. Wentzcovitch, Yang Sun
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41206v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 165：
-标题：Quantum-centric assessment of saturated ferromagnetism beyond the flat-band limit
-作者：Kosuke Nogaki, Tomonori Shirakawa, Seiji Yunoki, Ryotaro Arita
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34204v1
+标题：Holographic p-wave magnetism: finite-wavevector order and odd-parity electron spectra
+作者：Wen-Yu Wen
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41167v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 166：
-标题：Foundation interatomic potentials capture structural disorder in metallic glasses
-作者：Dario Massa, Luca Leoni, Antoni Wadowski, Kacper Cybinski, Anshul D. S. Parmar, Carmine Autieri, Cesare Franchini, Jan Wrobel, Silvia Bonfanti, Piotr Sankowski
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34156v1
+标题：Non-equilibrium dynamics of fractionalization in a fractal spin liquid
+作者：Shi Feng, Johannes Knolle, Willian M. H. Natori
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41166v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 167：
-标题：When High Capacity Becomes Undeployable: Pore-Filling Constraints for Multi-Objective Optimization of Direct Air Capture Sorbents
-作者：Yujie Liu, Xuehua Shen, Zuotai Zhang
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34154v1
+标题：Chirality from rutile crystals
+作者：Samsia Mamoudou Taganga, Jean Milengezi, Safari Amisi, Eric Bousquet
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41153v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 168：
-标题：Nontrivial criticality and weakly first-order transitions in the frustrated spin-1 chain with single-ion anisotropy
-作者：Qiang Luo, Shijie Hu, Jize Zhao, Sebastian Eggert, Xiaoqun Wang
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34145v1
+标题：Chirality-induced spin and orbital Rashba-Edelstein effects in twisted van der Waals materials
+作者：Sebastian Perez-Patricio, Zhiren He, Roxana Mitzaye Del Castillo Vazquez, Jagoda Slawinska
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41128v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 169：
-标题：Quantum Metric Connects Bond Delocalization to Phonon Softening
-作者：Tianqi Deng, Tiejun Zhu
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34118v1
+标题：Surface criticality in the low-energy entanglement spectrum of the (2+1)D transverse-field Ising model
+作者：Jiwen Chen, Zhe Wang, Zheng Yan, Bin-Bin Mao
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41113v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 170：
-标题：Tunable quantum metric driven nonlinear valley Hall effect in the PT-symmetric sliding antiferroelectric MoS$\_2$
-作者：Wen-Xin Jiang, Zhen-Hao Gong, Zhigang Gui, M. Umar Farooq, Li Huang
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34116v1
+标题：Single Graphene Quantum dots in a single molecular nanoparticle
+作者：Huynh Thanh Trung, Suman Sarkar, Océane Capelle, Sébastien Quistrebert, Frédéric fossard, Daniel Medina-Lopez, Cynthia Banga-Kpako, Elsa Cassette, Stéphane Campidelli, Jean-Sébastien Lauret
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41095v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 171：
-标题：Quantum Geometric Origin of Néel-Order-Driven Magneto-Optical Response in MnTe
-作者：Suman Rooj, M. S. Mrudul, Daegeun Jo, Peter M. Oppeneer
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34076v1
+标题：Dissipation fingerprints of chiral topological superconductors
+作者：Hailong Li, Qing Yan, Hua Jiang, X. C. Xie
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41036v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 172：
-标题：Toward a quantum resistance standard above liquid nitrogen temperature
-作者：Kaining Yang, Changwei Zhai, Naijie Ren, Kai Zhao, Chengyuan Li, Changhao Zhao, Yunfeng Lu, Yaning Wang, Jianting Zhao, Zheng Vitto Han
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34069v1
+标题：Layer-Selective Interlayer Exciton-Polarons in a 2H-MoS$\_2$ bilayer
+作者：Seongwon Gim, Dianne Lee, Hyunjun Jo, Yongju Jeong, Kenji Watanabe, Takashi Taniguchi, Hyeonjun Baek
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.41021v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 173：
-标题：On the level lines of bilayer potentials with a finite number of harmonics
-作者：A. Ya. Maltsev
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34033v1
+标题：The Sodium-Metal Interface to Na$\_5$RSi$\_4$O$\_{12}$: Stability, Kinetics and Current-Constriction
+作者：Ansgar Lowack, Rafael Anton, Kristian Nikolowski, Alexander Michaelis
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.40965v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 174：
-标题：Wannier-Based Low-Energy Electronic Structure Analysis of $λ$-(STF)$\_2$GaCl$\_4$
-作者：Arifa D. Agustin, Aulia A. Firdaus, Fathan M. Santana, Shuhei Fukuoka, Atsushi Kawamoto, Muhammad R. Ramadhan, Isao Watanabe, Dita P. Sari, Yasuyuki Ishii
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.34000v1
+标题：Emergent room-temperature $d$-wave altermagnetism in antiferromagnetic superlattices
+作者：Ersoy Şaşıoğlu, Börge Göbel, Paul R. Reißmann, Ingrid Mertig, Samir Lounis
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.40938v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 175：
-标题：Unified preparation of exact and asymptotic quantum many-body scars from Dicke states
-作者：Yuki Asari, Masaya Kunimi, Tetsuro Nikuni
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.33987v1
+标题：Electron Correlations and Electron-Phonon Coupling Lock Lattice-Spin-Charge Ordered Structures in La$\_3$Ni$\_2$O$\_7$
+作者：Ye Liu, Xiao-Di Liu, Liang-Jian Zou
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.40823v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 176：
-标题：Transport Layer-Driven Optimization of Color and Efficiency in TADF OLEDs for Large-Area Applications
-作者：Manish Kumar, Jawid Nikan, Luiz Pereira
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.33933v1
+标题：Tunable Majorana corner modes in a topological insulator superconductor heterostructure overlaid with magnetic meron textures
+作者：Ohidul Alam, Bhairab Mondal, Arijit Saha, Ashis K. Nandy
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.40790v2
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 177：
-标题：Revisiting the Schottky-Mott Relation for Metal/ Transition Metal Dichalcogenide Interfaces: The Role of Interface Dipoles
-作者：Chih-Piao Chuu, Shu-Jui Chang, Yu-Miin Sheu, Zih-Syuan Huang, Wei-Tung Liu, Po-Wei Chen, Sui-An Chou, Yu-Tung Lin, Chih-I Wu, Wen-Hao Chang, Chun-Liang Lin, H. -S. Philip Wong, Iuliana P. Radu
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.33929v1
+标题：From pair bubbles to rephasing echoes: nonlinear spectroscopy of pair continua
+作者：Alex Gomez-Salvador, Eugene Demler
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.40774v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 178：
-标题：PerovAgent: Autonomous Ligand Design for Halide Perovskite Nanocrystals
-作者：Seungjun Cha, Yoo Jae Jeong, Amanda Conde Del Moral, Juan-Pablo Correa-Baena, Seth R. Marder, David S. Ginger, Victor Fung, Guoxiang Hu
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.33913v1
+标题：Closed-loop discovery of fluorinated electrolyte additives for high-voltage lithium-metal batteries with expert-guided large language models
+作者：Haoxiang Yin, Liwen Zhang, Gang Wu, Lixue Cheng
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.40689v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 179：
-标题：Phono3GPU: GPU-Accelerated Linear Tetrahedron Integration for Phonon Thermal Transport
-作者：Jinhyeong Jo, Sungwoo Kang, Byungju Lee, Jung-Hoon Lee, Seugchul Kim
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.33912v1
+标题：Fork Tensor Network Solver for Cluster Dynamical Mean-Field Theory
+作者：Tae-Young Lee, Jeong-Hyeok Cha, Heung-Sik Kim, Hyun-Yong Lee
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.40656v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 180：
-标题：Cascading LO-phonon-mediated resonant energy transfer from excitons to Eu3+ for ultrahigh color purity red luminescence in europium-doped GaN
-作者：Shizhao Fan, Yue Xu, Yuhao Yin, Shitao Dong, Shaoqiang Chen, Xueyuan Chen, Zhan Su, Datao Tu, Qian Sun, Hui Yang
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.33891v1
+标题：UniSTEM: A Unified Multimodal Model for Electron-Microscopy Understanding and Generation
+作者：Linghao Kong, Yunfan Yang, Hanling Zhang, Zixuan Hu, Guanyu Chen, Ben Fei, Shixiang Tang, Xiaopeng Hong, Wangmeng Zuo
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.40639v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 181：
-标题：Structural Anisotropy in Bi$\_2$Se$\_3$/$λ$-(BETS)$\_2$GaCl$\_4$ Topological Insulator/Superconductor Bilayer
-作者：Fathan M. Santana, Arifa D. Agustin, Aulia A. Firdaus, Malik A. Baqiya, Darminto Darminto, Muhammad K. Nuryadin, Takahiko Sasaki, Isao Watanabe, Takuya Kobayashi, Hiromi Taniguchi, Yasuyuki Ishii, Pasquale Marra, Paolo Mele, Dita P. Sari
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.33869v1
+标题：Beyond the CrI$\_3$ Prototype: Rectangular Networks in Two-Dimensional Transition-Metal Fluorides
+作者：Xin Chen, Jin Zou, Zhen Han, Peng Zhang, Xu Cheng, Duo Wang
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.40602v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 182：
-标题：Self-Assembled Triangular Sc-rich Nanodomains: The Orign of Anomalous Alloy Scattering in ScAlN/GaN Heterostructures
-作者：Yuhao Yin, Shizhao Fan
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.33868v1
+标题：Anion-displacement Polar Order in Incommensurate Antiferroelectrics for Ultra-high Efficiency Capacitive Storage
+作者：Yongbo Fan, Chao Xu, Zhihong Luo, Chaoliang Zhang, Xiyang Wang, Lu Li, Jingyang Xu, Jinbo Wang, Juping Xu, Molly Meng-Jung Li, Haijun Wu, Huiqing Fan, Xiangdong Ding, Laijun Liu, Ye Zhu, Shujun Zhang, Kui Yao, Haitao Huang
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2612.00070v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 183：
-标题：Geometry Sets the Neutral MLIP-DFT Gap in Non-Covalent Binding, and Charged Systems Fail
-作者：Rui Ding, Zixin Ding, Rodrigo Pires Ferreira, Diantong Li, Junhong Chen, Yuxin Chen
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.33830v1
+标题：Dynamic backaction in ferromagnet--superconductor hybrids: Coupled micromagnetic and Ginzburg--Landau modeling of ferromagnetic resonance
+作者：Qingqin Dai, Weichao Yu
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.40570v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 184：
-标题：Spin-vibronic order in Ba$\_2$MgReO$\_6$
-作者：Zhishuo Huang, Takumi Gengo, Teruki Matsuzaki, Liviu F. Chibotaru, Naoya Iwahara
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.33814v1
+标题：Accelerated Discovery of Semiconductors with Ultralow Lattice Thermal Conductivity Using Domain Knowledge and uMLP
+作者：Yateng Wang, Chenxi Li, Jiabin Li, Zhonghao Xia, Lingzhi Cao, Jianye Liu, Jinming Zhai, Xingchen Shen, Jiangang He
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.40564v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 185：
-标题：Controlling truncation errors in loop tensor network renormalization
-作者：Rikuto Fushio, Kokin Cho, Yuta Yamamoto, Akira Otsuki, Masahito Yamazaki
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.33807v1
+标题：How many dimensions does chemical identity need? Learned element spaces from structures and compositions
+作者：Gian-Marco Rignanese
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.40562v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 186：
-标题：Exact subtraction of electron self-interaction from the Kohn-Sham equations
-作者：J. E. Ingall, Alister J. Page
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.33795v1
+标题：Curvature-Dependent Splitting of Field-Driven Multiferroic Domain Walls: Where a Meandering Wall Splits First
+作者：Koji Kawahara, Naoki Kawashima, Hiroyuki Suto
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.40545v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 187：
-标题：Solvent-Mediated Disintegration of a Vitrimer Network
-作者：Manoj K Patel, Tarak K Patra
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.33770v1
+标题：Spin-Polarized Majorana Modes from Andreev Confinement in an Altermagnetic Strip
+作者：Yang-Yang Li, Song-Bo Zhang
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.40484v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 188：
-标题：Electron exchange matters in electron spectroscopy
-作者：Michael J. Landry, Chuhang Liu, Ashley S. Dale, L. Dagny Davis, Griffin M. Haisman, Lijun Wu, Ray F. Egerton, Yimei Zhu, Mingda Li
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.33637v1
+标题：MatCalc: A Workflow Harness for Materials Property Calculation and Benchmarking
+作者：Runze Liu, Atul C. Thakur, Mgcini Keith Phuthi, Sojung Koo, Ji Qi, Tsz Wai Ko, Andrew S. Rosen, Shyue Ping Ong
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.40407v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 189：
-标题：Graphical Rules for Zero-energy Quantum-Interference Patterns in Bipartite Lattices
-作者：Xinhao Fan, Shunbo Hu, Jingzhe Chen
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.33630v1
+标题：Competing spiral periods and first-order transitions in layered kagome magnets
+作者：Vladimir Antropov
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.40292v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 190：
-标题：A scalable dense silicon qubit architecture with logical operations
-作者：Masahiro Tadokoro, Tetsuo Kodera
-发布日期：2026-11-25
-arXiv链接：https://arxiv.org/pdf/2611.33590v1
+标题：DeepTensorMoment: adaptive local representations for fast universal interatomic potentials
+作者：Xin Chen, Lifang Wang, Xingyu Gao, Bangkai Zhu, Yucheng Ouyang, Ying Liu, Haifeng Liu, Haifeng Song
+发布日期：2026-11-30
+arXiv链接：https://arxiv.org/pdf/2611.40243v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 191：
-标题：Machine-Learning Spin-Fermion Models for Strongly Disordered Magnets: Sb-Doped MnTe
-作者：Do Hoon Kiem, Parul R. Raghuvanshi, David S. Parker, Lucas Lindsay, Valentino R. Cooper, Tom Berlijn
-发布日期：2026-11-24
-arXiv链接：https://arxiv.org/pdf/2611.33544v1
+标题：4D Topological Quantum Field Theory, part II: TQFTs from (Fusion) 2-Categories, their Membrane-Net Interpretation, and Higher Kirby Colors
+作者：Lily Reisch
+发布日期：2026-11-29
+arXiv链接：https://arxiv.org/pdf/2611.40164v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 192：
-标题：Effects of Yttrium doping on Proton Conductivity in Ba(Fe, Co, Zr, Y)O$\_{3-δ}$ Cathode Materials for Proton Ceramic Fuel Cells
-作者：Chiyoung Kim, Ryan Jacobs, Jun Meng, Jack H. Duffy, Kyle S. Brinkman, Yueh-Lin Lee, Harry W. Abernathy, Dane Morgan
-发布日期：2026-11-24
-arXiv链接：https://arxiv.org/pdf/2611.33543v1
+标题：Strong Altermagnetic Spin Splitting and How It Arises from Nonmagnetic Atoms
+作者：Jonathan P. Mock, Wells Hero, Colin Lange, Rodrigo Jaeschke-Ubiergo, Jairo Sinova, Artem Abanov
+发布日期：2026-11-29
+arXiv链接：https://arxiv.org/pdf/2611.40096v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 193：
-标题：ILMlip: fast and universal machine-learning interatomic potentials
-作者：Jonas Hänseroth, Christian Dreßler
-发布日期：2026-11-24
-arXiv链接：https://arxiv.org/pdf/2611.33538v1
+标题：Time-resolved X-ray Magnetic Circular Dichroism Ptychography at the HERMES beamline of synchrotron SOLEIL
+作者：Lucia Gomez-Cruz, Niklas Martin, Lucas Perez, Christophe Thirion, Aurélien Masseboeuf, Olivier Fruchart, Rachid Belkhou
+发布日期：2026-11-29
+arXiv链接：https://arxiv.org/pdf/2611.40044v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 194：
-标题：Low-barrier-height Hf$\_\text{1-x}$Zr$\_\text{x}$O$\_2$ ferroelectric tunnel junctions with large ON-state currents
-作者：Shaoqing Ding, Jinyuan Yao, Eknath Sarkar, Emmanuel Quezada, Thomas N. Jackson, Susan Trolier-McKinstry, Suman Datta, Ying Liu
-发布日期：2026-11-24
-arXiv链接：https://arxiv.org/pdf/2611.33495v1
+标题：Attribute-Enriched Crystal Graph Learning for Optical-Spectrum Prediction and Photovoltaic Materials Discovery
+作者：Quach Thi Thai Binh, Nguyen Tran Gia Bao, Vu Thi Hanh Thu, Mingda Li, Nguyen Tuan Hung
+发布日期：2026-11-29
+arXiv链接：https://arxiv.org/pdf/2611.40041v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 195：
-标题：Infrared-absorption magnetometry in a diamond nanocavity: demonstration and limits at the nanoscale
-作者：Nicholas J. Sorensen, Elham Zohari, Chris Coutts, Sean McNaney, Matteo Feder, Hadi Zadeh-Haghighi, Sigurd Flågan, Vinaya K. Kavatamane, Christoph Simon, Paul E. Barclay
-发布日期：2026-11-24
-arXiv链接：https://arxiv.org/pdf/2611.33481v1
+标题：Point Defects in Two-Dimensional Materials: From Fundamental Coupling to Functional Properties
+作者：Nguyen Tuan Hung, Nguyen Tran Gia Bao, Renhui Liu, Ye Zhang, Jianqi Huang, Huaihong Guo, Vu Thi Hanh Thu, Teng Yang, Riichiro Saito
+发布日期：2026-11-29
+arXiv链接：https://arxiv.org/pdf/2611.40026v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 196：
-标题：Electron--phonon interactions in a pseudo--atomic orbital basis: superconductivity, transport, spectroscopy and thermal emission from one interpolated vertex
-作者：Marco Buongiorno Nardelli
-发布日期：2026-11-24
-arXiv链接：https://arxiv.org/pdf/2611.33473v1
+标题：Substrate Screening for Compact Electron-on-Neon Multiqubit Architectures
+作者：Toshiaki Kanai, Chuanwei Zhang
+发布日期：2026-11-29
+arXiv链接：https://arxiv.org/pdf/2611.40022v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 197：
-标题：Exact high-order spectral moments and moment-based reconstruction of polaron spectra at finite temperature for arbitrary linear electron-phonon coupling
-作者：Jeet Shannigrahi, Mona Berciu
-发布日期：2026-11-24
-arXiv链接：https://arxiv.org/pdf/2611.33431v1
+标题：Hierarchical Magnetoelectric Coupling in Artificial Ferri-Order van der Waals Heterostructures
+作者：Xilong Xu, Li Yang
+发布日期：2026-11-29
+arXiv链接：https://arxiv.org/pdf/2611.39993v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 198：
-标题：Spectroscopic Signatures of Polaronic Density Wave Fluctuations in Superconducting Bismuthates
-作者：Wojciech R. Pudełko, Muntaser Naamneh, Philip M. Dee, Hang Li, Eduardo B. Guedes, Dariusz J. Gawryluk, Anna Krztoń-Maziopa, Vahid Sazgari, Yona Soh, Ming Shi, Milan Radović, Johan Chang, Steven Johnston, Nicholas C. Plumb
-发布日期：2026-11-24
-arXiv链接：https://arxiv.org/pdf/2611.33422v1
+标题：(2+1)-Dimensional Phases With a Unique Vacuum and Generalized Fiber 2-Functors
+作者：Jamie J. Pearson, Apoorv Tiwari, Hao Xu
+发布日期：2026-11-29
+arXiv链接：https://arxiv.org/pdf/2611.39985v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 199：
-标题：Large-deformation constitutive modeling of viscoelastic foams: Application to an open-cell foam material
-作者：Jialiang Tao, Alexander K. Landauer, Zicheng Yan, Xiuqi Li, Christian Franck, David L Henann
-发布日期：2026-11-24
-arXiv链接：https://arxiv.org/pdf/2611.33416v1
+标题：RECAST: Approaching experimental accuracy in theoretical calculations of crystal structures
+作者：Utkarsh Singh, Pamela Costa Carvalho, Erna K. Delczeg-Czirjak, Olle Eriksson, Sergei I. Simak
+发布日期：2026-11-29
+arXiv链接：https://arxiv.org/pdf/2611.39971v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
 
 论文 200：
-标题：Unveiling ferroelectricity in wafer-scale beta-phase In$\_2$Se$\_3$
-作者：Kyungmin Yang, Hyunmin Cho, Jihwan Jeon, Tae Hyeon Park, Seojeong Ro, Hye Jung Kim, Jung-Hoon Lee, Jaewon Wang, Hyeon Suk Shin, Young-Min Kim, Chang Woo Myung, Roy H. Olsson, Seunguk Song, Deep Jariwala
-发布日期：2026-11-24
-arXiv链接：https://arxiv.org/pdf/2611.33405v1
+标题：Precursor pseudogap from charge fluctuations in kagome metals
+作者：Yuan Tian, Sergey Y. Savrasov
+发布日期：2026-11-29
+arXiv链接：https://arxiv.org/pdf/2611.39928v1
 研究目的：[生成失败: API 调用失败: ]
 主要发现：[生成失败: API 调用失败: ]
 ---
